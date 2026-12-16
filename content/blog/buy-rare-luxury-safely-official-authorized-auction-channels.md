@@ -8,6 +8,7 @@ slug: "buy-rare-luxury-safely-official-authorized-auction-channels"
 keywords: ["buy rare luxury safely", "authorized luxury retailer", "official brand boutique", "luxury auction house buying guide", "UHNI luxury buying"]
 tags: ["buying-channels", "provenance", "UHNI"]
 categories: ["Buying Guides"]
+featuredImage: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1600&q=80"
 faq:
   - q: "What is the safest channel to buy a rare luxury piece"
     a: "For new pieces, official brand boutiques and authorized retailers are usually the safest. For rare secondary-market pieces, reputable auction houses or established dealers with written authentication and return policies are preferred."

@@ -8,6 +8,7 @@ slug: "high-jewelry-private-appointment-checklist-uhni-buyers"
 keywords: ["high jewelry buying guide", "private appointment jewelry", "UHNI jewelry collector", "diamond certificate checklist", "jewelry provenance"]
 tags: ["high-jewelry", "provenance", "UHNI"]
 categories: ["Jewelry"]
+featuredImage: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1600&q=80"
 faq:
   - q: "What should I ask for during a high-jewelry private appointment"
     a: "Ask for stone certificates (where applicable), hallmarking/metal details, itemized invoice, provenance or ownership history, treatment disclosures, and written return/service/warranty terms before you commit."

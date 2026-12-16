@@ -30,7 +30,7 @@
       {{ range .Paginator.Pages }}
       <article class="post-card">
         <a class="post-card-media" href="{{ .RelPermalink }}">
-          {{ with .Params.featuredImage }}<img src="{{ . }}" alt="{{ $.Title }}" loading="lazy">{{ else }}<div class="post-thumb-fallback"><span>Fashluxee Journal</span></div>{{ end }}
+          {{ with .Params.featuredImage }}<img src="{{ . }}" alt="{{ $.Title }}" loading="lazy">{{ else }}<img src="/img/hero.jpg" alt="{{ $.Title }}" loading="lazy">{{ end }}
         </a>
         <div class="post-card-body">
           <div class="pill-row">{{ with .Params.categories }}{{ range first 1 . }}<span class="pill pill-gold">{{ . }}</span>{{ end }}{{ end }}<span class="pill">{{ .ReadingTime }} min read</span></div>

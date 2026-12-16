@@ -8,6 +8,7 @@ slug: "limited-edition-watches-provenance-guide-uhni-collectors"
 keywords: ["limited edition watches", "UHNI watch collectors", "watch provenance", "luxury watch buying guide", "authorized watch retailer"]
 tags: ["watches", "provenance", "UHNI"]
 categories: ["Watches"]
+featuredImage: "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=1600&q=80"
 faq:
   - q: "What documents matter most when buying a limited-edition watch"
     a: "Prioritize the original warranty card/papers, matching serial/reference numbers, service records, and proof of purchase where available. For rare pieces, also ask for period-correct box/set details and any manufacturer or authorized-service documentation."

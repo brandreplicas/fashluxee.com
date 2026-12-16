@@ -12,8 +12,8 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   brand = "Fashluxee"
-  tagline = "Private Luxury Editorial"
-  description = "Fashluxee is an independent luxury editorial and affiliate guide for UHNI collectors. We publish provenance-first insights on rare watches, high jewelry, and official buying channels."
+  tagline = "Private Buying Consultation"
+  description = "Fashluxee offers private luxury buying consultation and practical guides for watches, handbags, and fine jewelry. We help you verify sellers, documents, and official buying channels before you commit."
   whatsappNumber = "+919503021689"
   whatsappLink = "https://wa.me/+919503021689?text=Hi%20Fashluxee%2C%20I%27d%20like%20a%20private%20luxury%20buying%20consultation."
   phoneLink = "tel:+919503021689"

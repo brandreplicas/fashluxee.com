@@ -1,6 +1,6 @@
 <div class="announce-bar">
   <div class="container announce-inner">
-    <p class="announce-text"><span class="announce-seal" aria-hidden="true"></span><span>Independent luxury editorial</span><span class="announce-dot" aria-hidden="true"></span><span>Official sources only</span><span class="announce-dot" aria-hidden="true"></span><span>Private by appointment</span></p>
+    <p class="announce-text"><span class="announce-seal" aria-hidden="true"></span><span>Private buying consultation</span><span class="announce-dot" aria-hidden="true"></span><span>Official sources only</span><span class="announce-dot" aria-hidden="true"></span><span>Private by appointment</span></p>
     <button class="announce-link" type="button" id="openTourLink">Take the 60-second tour</button>
   </div>
 </div>
@@ -15,7 +15,7 @@
     </div>
     <nav class="site-nav" id="siteNav" aria-label="Primary">
       <a href="/" class="nav-link{{ if .IsHome }} is-active{{ end }}">Home</a>
-      <a href="/blog/" class="nav-link{{ if or (eq .Section "blog") (eq .RelPermalink "/blog/") }} is-active{{ end }}" data-tour="journal">Journal</a>
+      <a href="/blog/" class="nav-link{{ if or (eq .Section "blog") (eq .RelPermalink "/blog/") }} is-active{{ end }}" data-tour="journal">Guides</a>
       <a href="/about/" class="nav-link{{ if eq .RelPermalink "/about/" }} is-active{{ end }}">About</a>
       <a href="/contact/" class="nav-link{{ if eq .RelPermalink "/contact/" }} is-active{{ end }}" data-tour="contact">Contact</a>
       <form class="nav-search" action="/search/" method="get" role="search">

@@ -89,6 +89,18 @@ Reference repos inspected: `luxeforall.in` has named dealer/retailer lists; `lux
 - Static site has no SQL DB; SQLi risk is mainly N/A. Focus on XSS/CSP/headers/supply-chain/script hygiene and edge WAF/rate limiting for DDoS.
 
 ## Next actions
-1. Confirm v1 starter content count/angles (UHNI categories to prioritize) and tracking IDs/placeholders (GA4/Meta Pixel/GTM preference).
-2. Start implementation in repo (Hugo scaffold + Aurum theme + compliance cleanup + pages + blog system + SEO/tracking/security/tour).
-3. Set Render build command/publish dir/HUGO_VERSION and deploy after QA.
+1. Confirm tracking IDs/placeholders (GA4/Meta Pixel) and Render env `HUGO_VERSION` before deploy.
+2. Replace placeholder og/logo images with owned/licensed brand-safe assets when ready (no generic stock photos as service proof).
+3. Continue publishing fewer, deeper guides (1500+ words) with one original checklist/table/process and source-backed "as of" dates.
+
+## 2026-12-17 update (implemented in repo, not deployed by this session)
+- Repositioned site as a **private buying consultation** (not UHNI editorial/catalog voice): updated home/about/contact/header/footer/tour/manifest/llms messaging.
+- Removed thin/old blog posts and kept 2 deeper guides (renamed to match slugs):
+  - `content/blog/limited-edition-watch-provenance-checklist.md` (~1273 words) ? includes pre-buy checklist, tables, and official-source examples (Rolex store locator, GIA report check, BIS hallmarking).
+  - `content/blog/how-to-buy-rare-luxury-safely-official-authorized-auction-channels.md` (~1091 words) ? includes channel comparison table, fee math, verification process, red flags.
+- Removed Unsplash/stock-photo dependency in content by switching featured images to local `/img/hero.jpg` (still a placeholder image; replace with owned/licensed asset).
+- Removed unverified testimonial/client-screenshot claims from homepage content.
+- Cleaned stale copy references (Journal/collectors/UHNI/old slugs) in templates, `static/llms.txt`, and JS tour.
+- Added prose table styling in `static/css/site.css` for guide comparison/checklist tables.
+- QA: `hugo --gc --minify --cleanDestinationDir` passes (45 pages, 40 static). No BOM found in source files. Old removed blog slugs are absent from generated `public/` (will 404 on deploy).
+- Note: existing uncommitted work was present before this session; this session added further uncommitted changes.

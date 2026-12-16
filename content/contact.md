@@ -1,5 +1,5 @@
 ---
 title: "Contact"
-description: "Private consultation for UHNI collectors. Contact Fashluxee via WhatsApp or phone."
+description: "Private buying consultation for luxury watches, handbags, and fine jewelry. Contact Fashluxee via WhatsApp or phone."
 layout: "contact"
 ---

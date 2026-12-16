@@ -4,7 +4,7 @@ description: "How Fashluxee uses affiliate links and maintains editorial indepen
 ---
 ## Affiliate disclosure
 
-Fashluxee is an independent luxury editorial and affiliate guide. Some links on this site may be affiliate links.
+Fashluxee is a private buying consultation and independent editorial service. Some links on this site may be affiliate links in the future.
 
 If you click an affiliate link and make a purchase or booking with a third party, Fashluxee may earn a commission **at no extra cost to you**. This helps support our editorial work.
 

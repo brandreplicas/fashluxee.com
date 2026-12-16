@@ -1,22 +1,22 @@
 ---
-title: "About Fashluxee"
-description: "Fashluxee is an independent luxury editorial and affiliate guide for UHNI collectors, focused on rare watches, high jewelry, and verified official buying channels."
+title: "How Fashluxee Helps"
+description: "Fashluxee is a private buying consultation for watches, handbags, and fine jewelry. We help you check sellers, documents, and official buying channels."
 ---
 <p class="kicker">Our position</p>
 
-## An independent editorial for serious collectors
+## Private buying consultation, not a catalogue
 
-Fashluxee is a private luxury editorial and affiliate guide built for UHNI collectors. We focus on unique, high-demand pieces where provenance, authenticity, and buying channel matter as much as design.
+Fashluxee helps people make considered luxury purchases. We focus on watches, handbags, and fine jewelry where provenance, authenticity, and the buying channel matter as much as design.
 
-For more than a decade, we have helped clients navigate luxury buying decisions across social platforms. This website brings that experience into a controlled, editorial environment - so collectors can access clear guidance before making high-value decisions.
+Consultations happen privately on WhatsApp or by phone. The website holds the guides, checklists, and source notes so you can prepare before a purchase and keep a clear record of what was checked.
 
-<div class="note-box"><strong>What makes us different.</strong> We do not sell inventory, we do not push hype, and we do not point collectors toward counterfeit markets. The value is in clarity before commitment.</div>
+<div class="note-box"><strong>What this service is.</strong> A second pair of eyes before you pay. We do not sell inventory, push hype, or point buyers toward counterfeit markets. The value is in clarity before commitment.</div>
 
 ## What we do
 
-- Publish UHNI-focused guides on rare watches, high jewelry, and collectible luxury.
+- Publish in-depth guides on watches, handbags, and fine jewelry.
 - Explain how to evaluate provenance, documentation, service history, and condition.
-- Point readers toward official brand channels, authorized retailers, and reputable auction houses.
+- Point buyers toward official brand channels, authorized retailers, and reputable auction houses.
 - Offer private, discreet consultation by WhatsApp or phone.
 
 ## What we do not do
@@ -31,7 +31,7 @@ For more than a decade, we have helped clients navigate luxury buying decisions 
   <div class="standard">
     <span class="standard-num">01</span>
     <h3>Editorial independence</h3>
-    <p>Recommendations are based on collector relevance, provenance considerations, and channel credibility.</p>
+    <p>Guidance is based on practical buying risk, provenance considerations, and channel credibility.</p>
   </div>
   <div class="standard">
     <span class="standard-num">02</span>

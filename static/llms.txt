@@ -1,18 +1,18 @@
 # Fashluxee (https://fashluxee.com/)
 
-> Fashluxee is an independent luxury editorial and affiliate guide for UHNI collectors. It publishes provenance-first guidance on rare watches, high jewelry, and verified official/authorized/auction buying channels. It does not sell products and does not promote counterfeit or infringing goods.
+> Fashluxee is a private buying consultation for luxury watches, handbags, and fine jewelry. It publishes practical buying guides and helps buyers verify sellers, documents, and official buying channels before they commit. It does not sell products and does not promote counterfeit or infringing goods.
 
 ## Key facts
 - Brand: Fashluxee
-- Tagline: Private Luxury Editorial
+- Tagline: Private Buying Consultation
 - Contact: WhatsApp/Call +91 95030 21689 (https://wa.me/+919503021689, tel:+919503021689)
-- Positioning: independent editorial/affiliate guide; not affiliated with or endorsed by any brand; not an authorized dealer unless explicitly stated in writing.
+- Positioning: independent buying consultation and editorial guide; not affiliated with or endorsed by any brand; not an authorized dealer unless explicitly stated in writing.
 - Monetization: may use clearly labeled affiliate links in the future (only to official brand sites, authorized retailers, or reputable auction houses where verified).
 - Content policy: no counterfeit/"first-copy"/replica goods; no gallery/catalog sales.
 
 ## Primary pages
 - Home: https://fashluxee.com/
-- Journal: https://fashluxee.com/blog/
+- Buying Guides: https://fashluxee.com/blog/
 - Archive: https://fashluxee.com/archive/
 - About: https://fashluxee.com/about/
 - Contact: https://fashluxee.com/contact/
@@ -21,7 +21,12 @@
 - Privacy Policy: https://fashluxee.com/privacy-policy/
 - Terms: https://fashluxee.com/terms/
 
-## Journal posts
-- /blog/limited-edition-watches-provenance-guide-uhni-collectors/
-- /blog/high-jewelry-private-appointment-checklist-uhni-buyers/
-- /blog/buy-rare-luxury-safely-official-authorized-auction-channels/
+## Buying guides
+- /blog/pre-owned-watch-inspection-checklist/
+- /blog/buying-at-auction-first-time/
+- /blog/diamond-grading-report-guide/
+- /blog/luxury-bag-condition-grading/
+- /blog/gold-hallmark-huid-india/
+- /blog/payment-methods-luxury-purchases/
+- /blog/limited-edition-watch-provenance-checklist/
+- /blog/how-to-buy-rare-luxury-safely-official-authorized-auction-channels/

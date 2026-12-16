@@ -37,7 +37,7 @@
       <div class="page-hero-overlay"></div>
     </div>
     <div class="container page-hero-inner">
-      <p class="eyebrow">{{ .Site.Params.brand }} Journal</p>
+      <p class="eyebrow">{{ .Site.Params.brand }} Buying Guide</p>
       <h1>{{ .Title }}</h1>
       <p class="lead">{{ .Description | default .Summary | plainify | truncate 180 "..." }}</p>
       <div class="article-kicker">
@@ -49,7 +49,7 @@
   </section>
 
   <div class="container article-wrap section">
-    <a class="back-link" href="/blog/">Back to Journal</a>
+    <a class="back-link" href="/blog/">Back to Guides</a>
     <div class="disclosure-banner">
       <strong>Independent editorial note:</strong> {{ .Site.Params.brand }} is an independent luxury editorial/affiliate site. We are not affiliated with or endorsed by any brand and do not claim authorized-dealer status unless stated in writing. Some future links may be affiliate links; if used, they will be clearly labeled. <a href="/affiliate-disclosure/">Read disclosure</a>.
     </div>
@@ -61,7 +61,7 @@
     <section class="faq-section" id="faq">
       <p class="eyebrow eyebrow-dark">Questions, answered</p>
       <h2>Frequently asked questions</h2>
-      <p class="faq-intro">Clear answers to the questions collectors usually ask before making a decision.</p>
+      <p class="faq-intro">Clear answers to common questions before you commit to a purchase.</p>
       <div class="faq-list">
         {{ range $i, $item := . }}
         <details class="faq-item"{{ if eq $i 0 }} open{{ end }}>
@@ -77,7 +77,7 @@
       <div>
         <p class="kicker">Private guidance</p>
         <h3>Need a second set of eyes?</h3>
-        <p>For a discreet consultation on official or authorized buying channels, contact us on WhatsApp or call. No counterfeit sourcing.</p>
+        <p>Share the listing or product details on WhatsApp or call. We will help you check the channel, paperwork, and red flags before you commit. No counterfeit sourcing.</p>
       </div>
       <div class="contact-actions">
         <a class="btn-gold" href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-article">WhatsApp</a>
@@ -88,7 +88,7 @@
     <nav class="post-nav" aria-label="Previous and next article">
       <div class="post-nav-head">
         <p class="eyebrow eyebrow-dark">Keep reading</p>
-        <p class="post-nav-head-title">More from the Journal</p>
+        <p class="post-nav-head-title">More buying guides</p>
       </div>
       <div class="post-nav-grid">
         <div class="post-nav-item post-nav-prev">
@@ -127,14 +127,14 @@
 <section class="section section-soft">
   <div class="container">
     <div class="section-kicker">
-      <div class="section-head"><p class="eyebrow eyebrow-dark">Continue reading</p><h2>More from the Journal</h2></div>
-      <a class="section-link" href="/blog/">All articles</a>
+      <div class="section-head"><p class="eyebrow eyebrow-dark">Continue reading</p><h2>More buying guides</h2></div>
+      <a class="section-link" href="/blog/">All guides</a>
     </div>
     <div class="grid-3">
       {{ range first 3 (where (where .Site.RegularPages "Section" "blog") "Permalink" "ne" .Permalink) }}
       <article class="post-card">
         <a class="post-card-media" href="{{ .RelPermalink }}">
-          {{ with .Params.featuredImage }}<img src="{{ . }}" alt="{{ $.Title }}" loading="lazy">{{ else }}<div class="post-thumb-fallback"><span>Fashluxee Journal</span></div>{{ end }}
+          {{ with .Params.featuredImage }}<img src="{{ . }}" alt="{{ $.Title }}" loading="lazy">{{ else }}<div class="post-thumb-fallback"><span>Fashluxee Guides</span></div>{{ end }}
         </a>
         <div class="post-card-body">
           <p class="post-card-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>

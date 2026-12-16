@@ -10,7 +10,7 @@ By using this website, you agree to these terms.
 
 ## Editorial information only
 
-Fashluxee provides independent editorial and informational content about luxury goods and buying channels. Content is not legal, financial, investment, authentication, or appraisal advice. Always verify details directly with official brands, authorized retailers, or qualified professionals.
+Fashluxee provides private buying consultation and independent editorial information about luxury goods and buying channels. Consultation is not legal, financial, investment, authentication, or appraisal advice. Always verify details directly with official brands, authorized retailers, auction houses, laboratories, or qualified professionals.
 
 ## No counterfeit or infringing-goods sales
 
@@ -26,7 +26,7 @@ Some links may be affiliate links. See our [Affiliate Disclosure](/affiliate-dis
 
 ## Intellectual property
 
-Site design, original text, and owned images (including the Fashluxee logo and owned WhatsApp screenshots published on this site) are protected by applicable laws. Do not copy or reuse without permission.
+Site design and original text are protected by applicable laws. Do not copy or reuse without permission.
 
 ## Limitation of liability
 

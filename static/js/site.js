@@ -56,7 +56,7 @@
     });
   });
 
-  // Lightbox for testimonial screenshots
+  // Lightbox for images
   const lightbox = $('#lightbox');
   const lightboxImg = $('#lightboxImg');
   $$('.shot').forEach(shot => {
@@ -135,9 +135,9 @@
   const tourTitle = $('#tourTitle');
     const brand = (document.body.dataset.brand || 'Fashluxee').trim();
   const steps = [
-    { title:'A private editorial, built for discernment', text: brand + ' is an independent luxury editorial for UHNI collectors - focused on rare watches, high jewelry, and verified official buying channels. No counterfeit goods. No gallery sales.', selector:null },
-    { title:'Discover the Journal', text:'Explore UHNI-focused guides on provenance, private appointments, authentication, and safe acquisition channels. New articles are published regularly.', selector:'[data-tour="journal"]' },
-    { title:'Private consultation', text:'Need a discreet buying consultation? Use WhatsApp or call - the same trusted number.', selector:'[data-tour="contact"]' },
+    { title:'Private buying consultation', text: brand + ' helps you check the seller, paperwork, and official buying channel before a high-value luxury purchase. No counterfeit goods. No catalog sales.', selector:null },
+    { title:'Read the buying guides', text:'Use the guides for practical checklists, channel comparisons, and document checks before you commit to a purchase.', selector:'[data-tour="journal"]' },
+    { title:'Ask before you buy', text:'Share the listing or seller details on WhatsApp or by phone for a private, discreet second opinion.', selector:'[data-tour="contact"]' },
     { title:'Transparency first', text:'Affiliate relationships are disclosed clearly. ' + brand + ' is independent and not an authorized dealer unless explicitly stated in writing.', selector:null }
   ];
   let tourIndex = 0;

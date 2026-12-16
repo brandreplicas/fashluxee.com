@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="How to read a diamond grading report illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F2E8"/>
+      <stop offset="100%" stop-color="#E7DAC2"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9AA6A"/>
+      <stop offset="100%" stop-color="#8A6A2F"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#B89A63" stroke-opacity=".16"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <g transform="translate(1030 300)">
+    <polygon points="0,-170 120,-70 70,140 -70,140 -120,-70" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="3" filter="url(#shadow)"/>
+    <polygon points="0,-170 40,-70 -40,-70" fill="#EDE2CC" stroke="#C8A86A"/>
+    <polygon points="120,-70 40,-70 70,140" fill="#F5EFE2" stroke="#C8A86A"/>
+    <polygon points="-120,-70 -40,-70 -70,140" fill="#F5EFE2" stroke="#C8A86A"/>
+    <polygon points="40,-70 70,140 0,40 -70,140 -40,-70" fill="#F9F5EE" stroke="#C8A86A"/>
+    <polygon points="-40,-70 40,-70 0,40" fill="#EFE6D3" stroke="#C8A86A"/>
+    <line x1="-120" y1="-70" x2="120" y2="-70" stroke="#8A6A2F" stroke-width="2"/>
+  </g>
+  <g transform="translate(170 430)" filter="url(#shadow)">
+    <rect width="560" height="360" rx="12" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="560" height="58" rx="12" fill="#F1E8D6"/>
+    <text x="34" y="38" font-family="Georgia,serif" font-size="28" fill="#3D2E1A">Grading Report</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#5A4A35">
+      <text x="34" y="105">Report number</text><text x="330" y="105" fill="#3D2E1A">Verify online</text>
+      <text x="34" y="150">Shape / Carat</text><text x="330" y="150" fill="#3D2E1A">Match stone</text>
+      <text x="34" y="195">Color / Clarity</text><text x="330" y="195" fill="#3D2E1A">Grade scales</text>
+      <text x="34" y="240">Cut / Polish / Symmetry</text><text x="330" y="240" fill="#3D2E1A">Finish quality</text>
+      <text x="34" y="285">Comments / Treatments</text><text x="330" y="285" fill="#3D2E1A">Read carefully</text>
+      <line x1="300" y1="82" x2="300" y2="320" stroke="#D8C8A8"/>
+    </g>
+  </g>
+  <text x="120" y="175" font-family="Georgia,serif" font-size="72" fill="#3D2E1A">Diamond Grading</text>
+  <text x="122" y="245" font-family="Georgia,serif" font-size="54" fill="#8A6A2F">Report Guide</text>
+  <text x="124" y="312" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6A5A45" letter-spacing="2">READ THE 4CS. CHECK THE LAB. VERIFY THE NUMBER.</text>
+  <rect x="122" y="346" width="500" height="2" fill="url(#gold)"/>
+  <text x="124" y="835" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#7A6A55" letter-spacing="4">FASHLUXEE PRIVATE BUYING CONSULTATION</text>
+</svg>

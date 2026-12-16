@@ -4,7 +4,7 @@ description: "Fashluxee editorial standards, sourcing rules, affiliate transpare
 ---
 ## Editorial Policy
 
-Fashluxee publishes independent luxury editorial content for UHNI collectors.
+Fashluxee publishes independent buying guides and offers private buying consultation for luxury watches, handbags, and fine jewelry.
 
 ## Editorial standards
 
@@ -22,7 +22,7 @@ Fashluxee publishes independent luxury editorial content for UHNI collectors.
 ## Images, media, and rights
 
 - We use only media we own or have explicit rights to use (owned, licensed, or official/affiliate/press permission).
-- The Fashluxee logo and WhatsApp conversation screenshots published on this site are owned/genuine assets used with permission/privacy redaction.
+- Use only media that is owned or has explicit rights/permission. Do not use unlicensed brand imagery or generic stock photos that misrepresent the service.
 - Brand names and trademarks belong to their respective owners.
 
 ## Corrections

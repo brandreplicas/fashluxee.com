@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Pre-owned watch inspection checklist illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F2E8"/>
+      <stop offset="100%" stop-color="#E7DAC2"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9AA6A"/>
+      <stop offset="100%" stop-color="#8A6A2F"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#B89A63" stroke-opacity=".16"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <g transform="translate(980 210)">
+    <circle cx="0" cy="0" r="210" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="3" filter="url(#shadow)"/>
+    <circle cx="0" cy="0" r="185" fill="none" stroke="#C8A86A" stroke-width="2"/>
+    <circle cx="0" cy="0" r="150" fill="none" stroke="#B89A63" stroke-opacity=".35"/>
+    <g stroke="#8A6A2F" stroke-linecap="round"><line x1="0" y1="-165" x2="0" y2="-138" stroke-width="4"/><line x1="0" y1="165" x2="0" y2="138" stroke-width="4"/><line x1="-165" y1="0" x2="-138" y2="0" stroke-width="4"/><line x1="165" y1="0" x2="138" y2="0" stroke-width="4"/></g>
+    <path d="M0 20V-95" stroke="#3D2E1A" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-14 10L78 -38" stroke="#8A6A2F" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="8" fill="#8A6A2F"/>
+  </g>
+  <g transform="translate(190 470)" filter="url(#shadow)">
+    <rect width="520" height="300" rx="12" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="520" height="58" rx="12" fill="#F1E8D6"/>
+    <text x="34" y="38" font-family="Georgia,serif" font-size="28" fill="#3D2E1A">Inspection Checklist</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#5A4A35">
+      <g transform="translate(34 100)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><text x="40" y="2">Case, dial &amp; hands</text></g>
+      <g transform="translate(34 145)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><text x="40" y="2">Movement &amp; service history</text></g>
+      <g transform="translate(34 190)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><text x="40" y="2">Serial, papers &amp; seller</text></g>
+      <g transform="translate(34 235)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><text x="40" y="2">Price vs. condition &amp; risk</text></g>
+    </g>
+  </g>
+  <g transform="translate(1110 560)" filter="url(#shadow)">
+    <circle cx="70" cy="70" r="70" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <circle cx="70" cy="70" r="48" fill="none" stroke="#C8A86A" stroke-width="2"/>
+    <line x1="120" y1="120" x2="185" y2="185" stroke="#8A6A2F" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <text x="120" y="180" font-family="Georgia,serif" font-size="72" fill="#3D2E1A">Pre-Owned Watch</text>
+  <text x="122" y="250" font-family="Georgia,serif" font-size="54" fill="#8A6A2F">Inspection Checklist</text>
+  <text x="124" y="315" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6A5A45" letter-spacing="2">INSPECT CONDITION. CONFIRM PAPERS. PRICE THE RISK.</text>
+  <rect x="122" y="350" width="430" height="2" fill="url(#gold)"/>
+  <text x="124" y="835" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#7A6A55" letter-spacing="4">FASHLUXEE PRIVATE BUYING CONSULTATION</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Limited edition watch provenance checklist illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F2E8"/>
+      <stop offset="100%" stop-color="#E8DCC6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8A86A"/>
+      <stop offset="100%" stop-color="#8A6A2F"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#B89A63" stroke-opacity=".18"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#3D2E1A" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <circle cx="1280" cy="170" r="220" fill="none" stroke="#B89A63" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="1280" cy="170" r="170" fill="none" stroke="#B89A63" stroke-opacity=".18" stroke-width="2"/>
+  <g transform="translate(940 170)">
+    <circle cx="0" cy="0" r="210" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="3" filter="url(#shadow)"/>
+    <circle cx="0" cy="0" r="186" fill="none" stroke="#C8A86A" stroke-width="2"/>
+    <circle cx="0" cy="0" r="8" fill="#8A6A2F"/>
+    <g stroke="#8A6A2F" stroke-linecap="round">
+      <line x1="0" y1="-165" x2="0" y2="-135" stroke-width="4"/>
+      <line x1="0" y1="165" x2="0" y2="135" stroke-width="4"/>
+      <line x1="-165" y1="0" x2="-135" y2="0" stroke-width="4"/>
+      <line x1="165" y1="0" x2="135" y2="0" stroke-width="4"/>
+      <g stroke-width="2" stroke-opacity=".8">
+        <line x1="82" y1="-143" x2="74" y2="-129"/><line x1="143" y1="-82" x2="129" y2="-74"/>
+        <line x1="143" y1="82" x2="129" y2="74"/><line x1="82" y1="143" x2="74" y2="129"/>
+        <line x1="-82" y1="143" x2="-74" y2="129"/><line x1="-143" y1="82" x2="-129" y2="74"/>
+        <line x1="-143" y1="-82" x2="-129" y2="-74"/><line x1="-82" y1="-143" x2="-74" y2="-129"/>
+      </g>
+    </g>
+    <path d="M0 18 L0 -92" stroke="#3D2E1A" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-14 10 L86 -46" stroke="#8A6A2F" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="112" fill="none" stroke="#B89A63" stroke-opacity=".35" stroke-width="1.5"/>
+    <path d="M-210 -35 h-70 a14 14 0 0 0-14 14 v42 a14 14 0 0 0 14 14 h70" fill="none" stroke="#8A6A2F" stroke-width="3"/>
+    <path d="M210 -35 h70 a14 14 0 0 1 14 14 v42 a14 14 0 0 1-14 14 h-70" fill="none" stroke="#8A6A2F" stroke-width="3"/>
+  </g>
+  <g transform="translate(170 540)" filter="url(#shadow)">
+    <rect x="0" y="0" width="540" height="250" rx="10" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect x="0" y="0" width="540" height="58" rx="10" fill="#F1E8D6"/>
+    <text x="34" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#3D2E1A">Provenance Checklist</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#5A4A35">
+      <g transform="translate(34 96)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><text x="40" y="2">Reference / serial match</text></g>
+      <g transform="translate(34 138)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><text x="40" y="2">Papers &amp; service record</text></g>
+      <g transform="translate(34 180)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.5"/><text x="40" y="2">Seller channel verified</text></g>
+    </g>
+  </g>
+  <g transform="translate(1020 560)">
+    <path d="M0 0 h170 a10 10 0 0 1 10 10 v210 a10 10 0 0 1-10 10 h-170 a10 10 0 0 1-10-10 v-210 a10 10 0 0 1 10-10 z" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5" filter="url(#shadow)"/>
+    <circle cx="85" cy="58" r="28" fill="none" stroke="#C8A86A" stroke-width="2"/>
+    <path d="M85 42 v18 l14 8" fill="none" stroke="#8A6A2F" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="85" y="128" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#3D2E1A">Warranty</text>
+    <text x="85" y="156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#7A6A55">REFERENCE MATCH</text>
+    <path d="M30 186 h110 M30 206 h82" stroke="#C8A86A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="120" y="180" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#3D2E1A">Limited-Edition Watch</text>
+  <text x="122" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="54" fill="#8A6A2F">Provenance Checklist</text>
+  <text x="124" y="315" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#6A5A45" letter-spacing="2">VERIFY THE WATCH. VERIFY THE PAPERS. VERIFY THE SELLER.</text>
+  <rect x="122" y="350" width="360" height="2" fill="url(#gold)"/>
+  <text x="124" y="835" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#7A6A55" letter-spacing="4">FASHLUXEE PRIVATE BUYING CONSULTATION</text>
+</svg>

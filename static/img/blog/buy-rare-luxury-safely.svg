@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="How to buy rare luxury safely illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F1E8"/>
+      <stop offset="100%" stop-color="#E6D8BE"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9AA6A"/>
+      <stop offset="100%" stop-color="#8A6A2F"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#B89A63" stroke-opacity=".16"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <path d="M1180 120c70 0 120 54 120 120 0 90-120 200-120 200S1060 330 1060 240c0-66 50-120 120-120z" fill="none" stroke="#B89A63" stroke-opacity=".25" stroke-width="2"/>
+
+  <g transform="translate(160 450)" filter="url(#shadow)">
+    <rect x="0" y="0" width="340" height="300" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <path d="M110 0 v-60 a60 60 0 0 1 120 0 v60" fill="none" stroke="#8A6A2F" stroke-width="4"/>
+    <rect x="38" y="58" width="264" height="120" rx="8" fill="#F2E8D5" stroke="#C8A86A" stroke-width="1.5"/>
+    <path d="M70 98h200M70 128h140" stroke="#B89A63" stroke-width="2" stroke-linecap="round"/>
+    <text x="170" y="240" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#3D2E1A">Boutique</text>
+    <text x="170" y="270" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#7A6A55" letter-spacing="3">OFFICIAL BRAND</text>
+  </g>
+
+  <g transform="translate(620 450)" filter="url(#shadow)">
+    <rect x="0" y="0" width="340" height="300" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <path d="M170 24 l88 30v62c0 70-44 112-88 134-44-22-88-64-88-134V54z" fill="#F2E8D5" stroke="#8A6A2F" stroke-width="2.5"/>
+    <path d="M136 122 l24 24 48-56" fill="none" stroke="#8A6A2F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="170" y="240" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#3D2E1A">Authorized</text>
+    <text x="170" y="270" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#7A6A55" letter-spacing="3">VERIFIED RETAILER</text>
+  </g>
+
+  <g transform="translate(1080 450)" filter="url(#shadow)">
+    <rect x="0" y="0" width="340" height="300" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <path d="M90 78h160l-20 78H110z" fill="#F2E8D5" stroke="#8A6A2F" stroke-width="2.5"/>
+    <path d="M140 78v-18a30 30 0 0 1 60 0v18" fill="none" stroke="#8A6A2F" stroke-width="2.5"/>
+    <path d="M120 172h100" stroke="#8A6A2F" stroke-width="3" stroke-linecap="round"/>
+    <text x="170" y="240" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#3D2E1A">Auction</text>
+    <text x="170" y="270" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#7A6A55" letter-spacing="3">REPUTABLE HOUSE</text>
+  </g>
+
+  <g stroke="#A9874E" stroke-width="2.5" stroke-dasharray="8 10" fill="none">
+    <path d="M500 600h120"/>
+    <path d="M960 600h120"/>
+  </g>
+  <g fill="#A9874E">
+    <circle cx="560" cy="600" r="5"/><circle cx="1020" cy="600" r="5"/>
+  </g>
+
+  <text x="120" y="175" font-family="Georgia,'Times New Roman',serif" font-size="72" fill="#3D2E1A">Buy Rare Luxury Safely</text>
+  <text x="122" y="245" font-family="Georgia,'Times New Roman',serif" font-size="50" fill="#8A6A2F">Choose the right buying channel</text>
+  <text x="124" y="312" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6A5A45" letter-spacing="2">COMPARE CHANNELS. VERIFY DOCUMENTS. CALCULATE TRUE COST.</text>
+  <rect x="122" y="346" width="430" height="2" fill="url(#gold)"/>
+  <text x="124" y="835" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#7A6A55" letter-spacing="4">FASHLUXEE PRIVATE BUYING CONSULTATION</text>
+</svg>

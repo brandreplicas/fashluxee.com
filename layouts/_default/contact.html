@@ -1,36 +1,40 @@
 {{ define "main" }}
-<section class="page-hero">
-  <div class="container">
-    <p class="eyebrow eyebrow-dark">Contact</p>
-    <h1>Private consultation, discreetly handled.</h1>
+<section class="page-hero page-hero-banner">
+  <div class="page-hero-media" aria-hidden="true">
+    <img src="/img/hero.jpg" alt="">
+    <div class="page-hero-overlay"></div>
+  </div>
+  <div class="container page-hero-inner">
+    <p class="eyebrow">Contact</p>
+    <h1>Private consultation, <span class="serif italic">discreetly</span> handled.</h1>
     <p class="lead">For UHNI collectors seeking guidance on rare watches, high jewelry, and verified official buying channels.</p>
   </div>
 </section>
 <section class="section">
   <div class="container contact-grid">
     <div class="contact-card">
-      <h3>Direct contact</h3>
+      <p class="kicker">Direct contact</p>
+      <h3>Speak with Fashluxee.</h3>
       <p class="small">We respond personally. No catalogs, no counterfeit sourcing, no mass sales flow.</p>
       <div class="contact-actions">
         <a class="btn-gold" href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-contact-page">WhatsApp {{ .Site.Params.phoneDisplay }}</a>
         <a class="btn-ghost" href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-contact-page">Call {{ .Site.Params.phoneDisplay }}</a>
       </div>
+      <div class="note-box mt-22">
+        <strong>Discretion.</strong> Share only what you are comfortable sharing. We never ask for unnecessary personal details.
+      </div>
     </div>
     <div class="contact-card prose contact-card-pad">
-      <h3>What we can help with</h3>
+      <p class="kicker">How we can help</p>
+      <h3>What to bring to the conversation.</h3>
       <ul>
         <li>Evaluating provenance, documentation, and condition before a high-value purchase</li>
-        <li>Understanding official boutique / authorized retailer / auction-house buying paths</li>
-        <li>Private appointment preparation and the right questions to ask</li>
-        <li>Editorial guidance on unique, high-demand luxury pieces</li>
+        <li>Understanding official boutique, authorized retailer, or auction-house channels</li>
+        <li>Preparing for a private appointment or collector inquiry</li>
+        <li>Clarifying whether a link or offer is from an official/authorized source</li>
       </ul>
-      <p class="small"><strong>Important:</strong> {{ .Site.Params.brand }} provides independent editorial guidance. We do not sell or source counterfeit/infringing goods and do not claim brand affiliation or authorized-dealer status unless stated in writing.</p>
+      <p>We do not source, sell, or verify counterfeit/replica goods. For brand-specific authenticity confirmation, use the brand's official client service.</p>
     </div>
   </div>
 </section>
 {{ end }}
-
-
-
-
-

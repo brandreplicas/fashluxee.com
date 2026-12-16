@@ -5,137 +5,200 @@
     <div class="hero-overlay"></div>
   </div>
   <div class="container hero-content">
-    <p class="eyebrow">Independent Luxury Editorial</p>
-    <h1>Discernment, Provenance,<br>and Private Access.</h1>
-    <p class="hero-lead">Fashluxee is a private editorial and affiliate guide for UHNI collectors --" focused on rare watches, high jewelry, and verified official buying channels. No counterfeit goods. No noise. Only considered guidance.</p>
+    <div class="hero-kicker-row">
+      <p class="eyebrow">Independent luxury editorial</p>
+      <span class="hero-seal">Since 2014</span>
+    </div>
+    <h1>Rare pieces.<br><span class="accent">Chosen with certainty.</span></h1>
+    <p class="hero-lead">Fashluxee is a private editorial and affiliate guide for UHNI collectors -- focused on rare watches, high jewelry, and verified official buying channels. No replicas. No noise. Only considered guidance.</p>
     <div class="hero-actions">
       <a class="btn-gold" href="/blog/">Explore the Journal</a>
       <a class="btn-ghost" href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-hero">Request Private Consultation</a>
     </div>
-    <ul class="hero-trust">
-      <li>Independent editorial</li>
-      <li>Affiliate links disclosed</li>
-      <li>Official/authorized sources only</li>
-      <li>Private WhatsApp & call</li>
-    </ul>
+    <div class="trust-banner" aria-label="Trust points">
+      <span class="trust-pill">Independent editorial</span>
+      <span class="trust-pill">Affiliate links disclosed</span>
+      <span class="trust-pill">Official sources only</span>
+      <span class="trust-pill">Private WhatsApp & call</span>
+    </div>
+    <p class="hero-note">A discreet starting point for collectors who value provenance, condition, and verified access over hype.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <div class="section-head">
-      <p class="eyebrow eyebrow-dark">What we cover</p>
-      <h2>Built for collectors who value rarity and certainty.</h2>
-      <p>We publish practical, provenance-first guidance for acquiring exceptional pieces through official and authorized channels --" with the discretion UHNI buyers expect.</p>
+    <div class="section-kicker">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-dark">What we cover</p>
+        <h2>Built for collectors who value rarity and certainty.</h2>
+        <p>Practical, provenance-first guidance for acquiring exceptional pieces through official and authorized channels -- with the discretion UHNI buyers expect.</p>
+      </div>
+      <a class="section-link" href="/about/">About Fashluxee</a>
     </div>
     <div class="grid-3">
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+      <a class="guide-card" href="/blog/">
+        <div class="guide-icon" aria-hidden="true">I</div>
         <h3>Rare Watches</h3>
         <p>Limited editions, allocation realities, service history, and provenance checks before you commit.</p>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3l2.5 4.5L19 10l-4.5 2.5L12 17l-2.5-4.5L5 10l4.5-2.5L12 3z"/></svg></div>
+        <span class="read-more">Explore guides</span>
+      </a>
+      <a class="guide-card" href="/blog/">
+        <div class="guide-icon" aria-hidden="true">II</div>
         <h3>High Jewelry</h3>
         <p>Private appointments, certification, hallmarking, and the questions that protect long-term value.</p>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 7h18v10H3z"/><path d="M7 7V5h10v2"/></svg></div>
+        <span class="read-more">Explore guides</span>
+      </a>
+      <a class="guide-card" href="/contact/">
+        <div class="guide-icon" aria-hidden="true">III</div>
         <h3>Verified Channels</h3>
-        <p>Official boutiques, authorized retailers, and reputable auction houses --" never counterfeit markets.</p>
-      </article>
+        <p>Official boutiques, authorized retailers, and reputable auction houses -- never counterfeit markets.</p>
+        <span class="read-more">Speak privately</span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="container split">
-    <div>
-      <p class="eyebrow eyebrow-dark">Our position</p>
-      <h2>Editorial independence. Transparent affiliations.</h2>
-      <p class="lead">{{ .Site.Params.brand }} has supported luxury buying decisions for 10+ years across social platforms. This site brings that expertise into a controlled, editorial home. When we use affiliate links, we disclose them clearly. We do not sell counterfeit goods, and we do not claim brand affiliation or authorized-dealer status unless proven in writing.</p>
-      <div class="center-cta"><a class="btn-ghost" href="/affiliate-disclosure/">Read affiliate disclosure</a></div>
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-kicker">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-dark">Editor's pick</p>
+        <h2>Start with the latest guide.</h2>
+        <p>One considered read, then the full journal when you want depth.</p>
+      </div>
+      <a class="section-link" href="/blog/">View all guides</a>
     </div>
-    <div class="panel">
-      <h3>The {{ .Site.Params.brand }} standard</h3>
-      <ul class="check-list">
-        <li>Provenance and documentation first</li>
-        <li>Official/authorized sources only (where verified)</li>
-        <li>Clear affiliate disclosures on relevant pages</li>
-        <li>Private consultation via WhatsApp or call</li>
-        <li>No counterfeit, infringing, or "first-copy" inventory</li>
-      </ul>
+    {{ $posts := where .Site.RegularPages "Section" "blog" }}
+    {{ $latest := index ($posts.ByDate.Reverse) 0 }}
+    {{ with $latest }}
+    <div class="featured-grid">
+      <article class="featured-card">
+        <a class="featured-media" href="{{ .RelPermalink }}" aria-label="Read {{ .Title }}">
+          {{ with .Params.featuredImage }}<img src="{{ . }}" alt="{{ $.Title }}">{{ else }}<img src="/img/hero.jpg" alt="{{ .Title }}">{{ end }}
+        </a>
+        <div class="featured-body">
+          <p class="featured-label">Latest from the journal</p>
+          <p class="meta">{{ .Date.Format "Jan 2, 2006" }} | {{ .ReadingTime }} min read</p>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Description }}</p>
+          <div><a class="btn-gold" href="{{ .RelPermalink }}">Read the guide</a></div>
+        </div>
+      </article>
+      <aside class="aside-panel">
+        <p class="kicker">How we help</p>
+        <h3>Quiet guidance before a high-value decision.</h3>
+        <p>Use the journal for independent context, then reach out privately when a purchase needs a second set of eyes.</p>
+        <ul class="check-list compact">
+          <li>Provenance and documentation checks</li>
+          <li>Official and authorized channel guidance</li>
+          <li>Private appointment preparation</li>
+          <li>Discreet WhatsApp or call</li>
+        </ul>
+        <div class="mt-22">
+          <a class="btn-ghost" href="{{ $.Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-featured">Private consultation</a>
+        </div>
+      </aside>
     </div>
+    {{ end }}
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <div class="section-head">
-      <p class="eyebrow eyebrow-dark">The Journal</p>
-      <h2>Recent guidance for serious collectors.</h2>
-      <p>Actionable, UHNI-focused reading --" designed to help you buy with confidence.</p>
+    <div class="section-kicker">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-dark">From the journal</p>
+        <h2>Recent editorial guidance.</h2>
+        <p>Focused reads on authentication, appointments, and safe acquisition channels.</p>
+      </div>
+      <a class="section-link" href="/blog/">All articles</a>
     </div>
     <div class="grid-3">
-      {{ range first 3 (where .Site.RegularPages "Section" "blog") }}
-      <a class="card card-link" href="{{ .RelPermalink }}">
-        <p class="meta">{{ .Date.Format "Jan 2, 2006" }} -| {{ .ReadingTime }} min read</p>
-        <h3>{{ .Title }}</h3>
-        <p>{{ .Description }}</p>
-        <span class="read-more">Read article</span>
-      </a>
+      {{ range first 3 (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+      <article class="post-card">
+        <a class="post-card-media" href="{{ .RelPermalink }}">
+          {{ with .Params.featuredImage }}<img src="{{ . }}" alt="{{ $.Title }}" loading="lazy">{{ else }}<div class="post-thumb-fallback"><span>Fashluxee Journal</span></div>{{ end }}
+        </a>
+        <div class="post-card-body">
+          <p class="meta">{{ .Date.Format "Jan 2, 2006" }} | {{ .ReadingTime }} min read</p>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Description }}</p>
+          <a class="read-more" href="{{ .RelPermalink }}">Read article</a>
+        </div>
+      </article>
       {{ end }}
     </div>
-    <div class="center-cta"><a class="btn-gold" href="/blog/">View all articles</a></div>
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="section section-soft">
   <div class="container">
-    <div class="section-head">
-      <p class="eyebrow eyebrow-dark">Real conversations</p>
-      <h2>Private client messages (shared with permission).</h2>
-      <p>Genuine WhatsApp conversations from clients we---ve assisted. Personal details are hidden for privacy.</p>
+    <div class="section-kicker">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-dark">How we choose</p>
+        <h2>Quiet standards, not loud claims.</h2>
+        <p>Every guide is filtered through the questions that matter before a high-value purchase.</p>
+      </div>
     </div>
-    <div class="shots-grid">
-      <figure class="shot"><img src="/img/testimonials/wa-chat-1.jpg" alt="WhatsApp client conversation screenshot 1" loading="lazy"><figcaption>Private consultation</figcaption></figure>
-      <figure class="shot"><img src="/img/testimonials/wa-chat-2.jpg" alt="WhatsApp client conversation screenshot 2" loading="lazy"><figcaption>Sourcing guidance</figcaption></figure>
-      <figure class="shot"><img src="/img/testimonials/wa-chat-3.jpg" alt="WhatsApp client conversation screenshot 3" loading="lazy"><figcaption>Client follow-up</figcaption></figure>
-      <figure class="shot"><img src="/img/testimonials/wa-chat-4.jpg" alt="WhatsApp client conversation screenshot 4" loading="lazy"><figcaption>Buying support</figcaption></figure>
-      <figure class="shot"><img src="/img/testimonials/testimonial-5.jpg" alt="Client conversation screenshot 5" loading="lazy"><figcaption>Client feedback</figcaption></figure>
-    </div>
-    <p class="note" style="margin-top:18px;">Screenshots are real and owned by {{ .Site.Params.brand }}; identifying details removed. They reflect advisory conversations, not product inventory.</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container contact-grid">
-    <div>
-      <p class="eyebrow eyebrow-dark">Private contact</p>
-      <h2>Request a discreet consultation.</h2>
-      <p class="lead">For UHNI collectors seeking guidance on rare watches, high jewelry, or verified buying channels. We respond personally via WhatsApp or phone.</p>
-    </div>
-    <div class="contact-card">
-      <h3>Speak with {{ .Site.Params.brand }}</h3>
-      <p class="small">No catalogs. No counterfeit sourcing. Independent editorial guidance and official-channel direction only.</p>
-      <div class="contact-actions">
-        <a class="btn-gold" href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-home-contact">WhatsApp</a>
-        <a class="btn-ghost" href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-home-contact">Call {{ .Site.Params.phoneDisplay }}</a>
+    <div class="standards-grid">
+      <div class="standard">
+        <span class="standard-num">01</span>
+        <h3>Is it genuine?</h3>
+        <p>We focus on authentic pieces and verified channels with a clear provenance story. Replicas and counterfeits are out of scope.</p>
+      </div>
+      <div class="standard">
+        <span class="standard-num">02</span>
+        <h3>Is the channel safe?</h3>
+        <p>We look at official boutiques, authorized retailers, and reputable auction houses -- including the documents and checks that protect you.</p>
+      </div>
+      <div class="standard">
+        <span class="standard-num">03</span>
+        <h3>Is it honest?</h3>
+        <p>Affiliate links are marked, limitations are stated, and guidance stays independent. No paid rankings. No counterfeit sourcing.</p>
       </div>
     </div>
   </div>
 </section>
 
+<section class="section">
+  <div class="container split">
+    <div>
+      <p class="eyebrow eyebrow-dark">Client notes</p>
+      <h2>Private client messages, shared with permission.</h2>
+      <p class="lead">Genuine WhatsApp conversations from clients we have assisted. Personal details are hidden for privacy.</p>
+      <p class="small">Real outcomes matter more than polished claims.</p>
+    </div>
+    <div class="note-box">
+      <strong>Discretion by default.</strong> We keep conversations private, avoid public catalog behavior, and guide only toward verified official or authorized channels.
+    </div>
+  </div>
+  <div class="container mt-28">
+    <div class="shots-grid">
+      <figure class="shot"><img src="/img/testimonials/wa-chat-1.jpg" alt="WhatsApp client conversation screenshot 1" loading="lazy"><figcaption>WhatsApp</figcaption></figure>
+      <figure class="shot"><img src="/img/testimonials/wa-chat-2.jpg" alt="WhatsApp client conversation screenshot 2" loading="lazy"><figcaption>WhatsApp</figcaption></figure>
+      <figure class="shot"><img src="/img/testimonials/wa-chat-3.jpg" alt="WhatsApp client conversation screenshot 3" loading="lazy"><figcaption>WhatsApp</figcaption></figure>
+      <figure class="shot"><img src="/img/testimonials/wa-chat-4.jpg" alt="WhatsApp client conversation screenshot 4" loading="lazy"><figcaption>WhatsApp</figcaption></figure>
+      <figure class="shot"><img src="/img/testimonials/testimonial-5.jpg" alt="Client testimonial screenshot 5" loading="lazy"><figcaption>Client note</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-band-inner">
+    <div>
+      <p class="eyebrow">A question before you buy?</p>
+      <h2>Ask before you commit.</h2>
+      <p>Tell us what you are considering, the channel, and what matters most. We respond personally by WhatsApp or call.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn-gold" href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-cta-band">WhatsApp us</a>
+      <a class="btn-ghost" href="/contact/">Contact page</a>
+    </div>
+  </div>
+</section>
+
 <div class="lightbox" id="lightbox" aria-hidden="true">
-  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">--</button>
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">x</button>
   <img id="lightboxImg" src="" alt="">
 </div>
 {{ end }}
-
-
-
-
-
-
-
-

@@ -24,7 +24,7 @@ disableKinds = ["taxonomy", "term"]
   metaPixel = "XXXXXXXXXXXXXXXXX" # replace with real Meta Pixel ID
 
 [markup.goldmark.renderer]
-  unsafe = false
+  unsafe = true
 
 [markup.goldmark.extensions.typographer]
   disable = true

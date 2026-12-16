@@ -4,47 +4,44 @@
       <div class="footer-brand">
         <div>
           <p class="footer-name">{{ .Site.Params.brand }}</p>
-          <p class="footer-tag">{{ .Site.Params.tagline }}</p>
+          <p class="footer-tag">Private Luxury Editorial</p>
         </div>
       </div>
-      <p class="footer-copy">{{ .Site.Params.description }}</p>
-      <p class="footer-disclaimer">{{ .Site.Params.brand }} is not affiliated with, endorsed by, or an authorized dealer of any brand unless explicitly stated in writing. All trademarks belong to their respective owners.</p>
+      <p class="footer-copy">An independent editorial and affiliate guide for UHNI collectors. We focus on rare watches, high jewelry, and verified official or authorized buying channels.</p>
+      <p class="footer-disclaimer">Not affiliated with, endorsed by, sponsored by, or an authorized dealer of any brand unless explicitly stated in writing. All trademarks belong to their respective owners.</p>
     </div>
     <div>
-      <p class="footer-title">Explore</p>
+      <p class="footer-title">Navigate</p>
       <ul class="footer-links">
+        <li><a href="/">Home</a></li>
         <li><a href="/blog/">Journal</a></li>
-        <li><a href="/archive/">Archive</a></li>
         <li><a href="/about/">About</a></li>
         <li><a href="/contact/">Contact</a></li>
-        <li><a href="/editorial-policy/">Editorial Policy</a></li>
+        <li><a href="/search/">Search</a></li>
+        <li><a href="/sitemap/">HTML Sitemap</a></li>
       </ul>
     </div>
     <div>
-      <p class="footer-title">Trust & Legal</p>
+      <p class="footer-title">Trust &amp; Legal</p>
       <ul class="footer-links">
-        <li><a href="/search/">Search</a></li>
-        <li><a href="/sitemap/">HTML Sitemap</a></li>
         <li><a href="/affiliate-disclosure/" data-tour="disclosure">Affiliate Disclosure</a></li>
+        <li><a href="/editorial-policy/">Editorial Policy</a></li>
         <li><a href="/privacy-policy/">Privacy Policy</a></li>
         <li><a href="/terms/">Terms</a></li>
-        <li><button class="link-btn" id="openConsentSettings" type="button">Cookie Settings</button></li>
       </ul>
     </div>
     <div>
       <p class="footer-title">Private Contact</p>
       <ul class="footer-links">
-        <li><a href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-footer">WhatsApp: {{ .Site.Params.phoneDisplay }}</a></li>
-        <li><a href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-footer">Call: {{ .Site.Params.phoneDisplay }}</a></li>
+        <li><a href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-footer">WhatsApp {{ .Site.Params.phoneDisplay }}</a></li>
+        <li><a href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-footer">Call {{ .Site.Params.phoneDisplay }}</a></li>
       </ul>
-      <p class="footer-small">No gallery. No counterfeit goods. Editorial guidance only.</p>
+      <p class="footer-small">No replica/counterfeit sourcing. No public catalog. Private consultation by appointment.</p>
+      <button id="openConsentSettings" class="link-btn" type="button">Cookie settings</button>
     </div>
   </div>
   <div class="container footer-bottom">
     <p>&copy; {{ now.Year }} {{ .Site.Params.brand }}. All rights reserved.</p>
-    <p>Made for discerning collectors.</p>
+    <p>Editorial independence. Transparent affiliations.</p>
   </div>
 </footer>
-
-
-

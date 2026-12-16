@@ -1,7 +1,11 @@
 {{ define "main" }}
-<section class="page-hero">
-  <div class="container">
-    <p class="eyebrow eyebrow-dark">Archive</p>
+<section class="page-hero page-hero-banner">
+  <div class="page-hero-media" aria-hidden="true">
+    <img src="/img/hero.jpg" alt="">
+    <div class="page-hero-overlay"></div>
+  </div>
+  <div class="container page-hero-inner">
+    <p class="eyebrow">Archive</p>
     <h1>Journal archive</h1>
     <p class="lead">Every {{ .Site.Params.brand }} editorial, in one place.</p>
   </div>

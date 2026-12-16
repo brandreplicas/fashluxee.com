@@ -1,21 +1,45 @@
 {{ define "main" }}
-<section class="page-hero">
-  <div class="container">
-    <p class="eyebrow eyebrow-dark">The Journal</p>
-    <h1>Editorial guidance for UHNI collectors.</h1>
-    <p class="lead">Provenance-first insights on rare watches, high jewelry, and verified official buying channels. No counterfeit goods. No infinite scroll.</p>
+<section class="page-hero page-hero-banner">
+  <div class="page-hero-media" aria-hidden="true">
+    <img src="/img/hero.jpg" alt="">
+    <div class="page-hero-overlay"></div>
+  </div>
+  <div class="container page-hero-inner">
+    <p class="eyebrow">The Journal</p>
+    <h1>Editorial guidance for <span class="serif italic">considered</span> collectors.</h1>
+    <p class="lead">Provenance-first insights on rare watches, high jewelry, and verified official buying channels. No counterfeit goods. No noise.</p>
   </div>
 </section>
 <section class="section">
   <div class="container">
+    <div class="section-kicker">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-dark">All guides</p>
+        <h2>Read before you buy.</h2>
+        <p>Practical checks, channel guidance, and questions worth asking before a high-value decision.</p>
+      </div>
+    </div>
+    <div class="pill-row" aria-label="Popular topics">
+      <a class="pill pill-gold" href="/search/?q=watches">Watches</a>
+      <a class="pill" href="/search/?q=jewelry">High jewelry</a>
+      <a class="pill" href="/search/?q=provenance">Provenance</a>
+      <a class="pill" href="/search/?q=appointment">Private appointments</a>
+      <a class="pill" href="/search/?q=authorized">Authorized channels</a>
+    </div>
     <div class="grid-3">
       {{ range .Paginator.Pages }}
-      <a class="card card-link" href="{{ .RelPermalink }}">
-        <p class="meta">{{ .Date.Format "Jan 2, 2006" }} | {{ .ReadingTime }} min read</p>
-        <h3>{{ .Title }}</h3>
-        <p>{{ .Description }}</p>
-        <span class="read-more">Read article</span>
-      </a>
+      <article class="post-card">
+        <a class="post-card-media" href="{{ .RelPermalink }}">
+          {{ with .Params.featuredImage }}<img src="{{ . }}" alt="{{ $.Title }}" loading="lazy">{{ else }}<div class="post-thumb-fallback"><span>Fashluxee Journal</span></div>{{ end }}
+        </a>
+        <div class="post-card-body">
+          <div class="pill-row">{{ with .Params.categories }}{{ range first 1 . }}<span class="pill pill-gold">{{ . }}</span>{{ end }}{{ end }}<span class="pill">{{ .ReadingTime }} min read</span></div>
+          <p class="meta">{{ .Date.Format "Jan 2, 2006" }}</p>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Description }}</p>
+          <a class="read-more" href="{{ .RelPermalink }}">Read article</a>
+        </div>
+      </article>
       {{ end }}
     </div>
     {{ if gt .Paginator.TotalPages 1 }}
@@ -30,5 +54,3 @@
   </div>
 </section>
 {{ end }}
-
-

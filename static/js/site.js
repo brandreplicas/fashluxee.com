@@ -160,6 +160,7 @@
     else localStorage.setItem(tourKey,'1');
     clearHighlight(); if(!tour) return; tour.hidden=true; tour.setAttribute('aria-hidden','true');
   }
+  $('#openTourLink') && $('#openTourLink').addEventListener('click', function(){ localStorage.removeItem(tourKey); openTour(); });
   $('#tourSkip') && $('#tourSkip').addEventListener('click', closeTour);
   $('#tourBackdrop') && $('#tourBackdrop').addEventListener('click', closeTour);
   $('#tourBack') && $('#tourBack').addEventListener('click', ()=>showTourStep(tourIndex-1));

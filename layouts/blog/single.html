@@ -31,15 +31,25 @@
 
 {{ define "main" }}
 <article class="blog-article">
-  <div class="container article-wrap">
-    <p class="eyebrow eyebrow-dark">{{ .Site.Params.brand }} Journal</p>
-    <h1 class="article-title">{{ .Title }}</h1>
-    <p class="article-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ with .Params.tags }} <span class="dot">|</span> {{ delimit . ", " }}{{ end }}</p>
-    {{ with .Params.featuredImage }}
-    <figure class="article-hero-media">
-      <img src="{{ . }}" alt="{{ $.Title }}" loading="eager">
-    </figure>
-    {{ end }}
+  <section class="page-hero page-hero-banner">
+    <div class="page-hero-media" aria-hidden="true">
+      {{ with .Params.featuredImage }}<img src="{{ . }}" alt="">{{ else }}<img src="/img/hero.jpg" alt="">{{ end }}
+      <div class="page-hero-overlay"></div>
+    </div>
+    <div class="container page-hero-inner">
+      <p class="eyebrow">{{ .Site.Params.brand }} Journal</p>
+      <h1>{{ .Title }}</h1>
+      <p class="lead">{{ .Description | default .Summary | plainify | truncate 180 "..." }}</p>
+      <div class="article-kicker">
+        <span class="pill pill-gold">Editorial guide</span>
+        <span class="pill"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></span>
+        <span class="pill">{{ .ReadingTime }} min read</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container article-wrap section">
+    <a class="back-link" href="/blog/">Back to Journal</a>
     <div class="disclosure-banner">
       <strong>Independent editorial note:</strong> {{ .Site.Params.brand }} is an independent luxury editorial/affiliate site. We are not affiliated with or endorsed by any brand and do not claim authorized-dealer status unless stated in writing. Some future links may be affiliate links; if used, they will be clearly labeled. <a href="/affiliate-disclosure/">Read disclosure</a>.
     </div>
@@ -61,15 +71,26 @@
     </section>
     {{ end }}
 
-    <div class="article-cta">
-      <p><strong>Need private guidance</strong> For a discreet consultation on official/authorized buying channels, contact us on <a href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-article">WhatsApp</a> or <a href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-article">call {{ .Site.Params.phoneDisplay }}</a>. No counterfeit sourcing.</p>
+    <div class="article-cta-panel">
+      <div>
+        <p class="kicker">Private guidance</p>
+        <h3>Need a second set of eyes?</h3>
+        <p>For a discreet consultation on official or authorized buying channels, contact us on WhatsApp or call. No counterfeit sourcing.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn-gold" href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-article">WhatsApp</a>
+        <a class="btn-ghost" href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-article">Call {{ .Site.Params.phoneDisplay }}</a>
+      </div>
     </div>
   </div>
 </article>
 
 <section class="section section-soft">
   <div class="container">
-    <div class="section-head"><div><p class="eyebrow eyebrow-dark">Continue reading</p><h2>More from the Journal</h2></div></div>
+    <div class="section-kicker">
+      <div class="section-head"><p class="eyebrow eyebrow-dark">Continue reading</p><h2>More from the Journal</h2></div>
+      <a class="section-link" href="/blog/">All articles</a>
+    </div>
     <div class="grid-3">
       {{ range first 3 (where (where .Site.RegularPages "Section" "blog") "Permalink" "ne" .Permalink) }}
       <article class="post-card">
@@ -80,6 +101,7 @@
           <p class="post-card-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
           <p>{{ .Description | default .Summary | plainify | truncate 140 "..." }}</p>
+          <a class="read-more" href="{{ .RelPermalink }}">Read article</a>
         </div>
       </article>
       {{ end }}

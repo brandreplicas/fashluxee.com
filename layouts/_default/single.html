@@ -1,7 +1,11 @@
 {{ define "main" }}
-<section class="page-hero">
-  <div class="container">
-    <p class="eyebrow eyebrow-dark">{{ .Site.Params.brand }}</p>
+<section class="page-hero page-hero-banner">
+  <div class="page-hero-media" aria-hidden="true">
+    <img src="/img/hero.jpg" alt="">
+    <div class="page-hero-overlay"></div>
+  </div>
+  <div class="container page-hero-inner">
+    <p class="eyebrow">{{ .Site.Params.brand }}</p>
     <h1>{{ .Title }}</h1>
     {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
   </div>
@@ -12,4 +16,3 @@
   </div>
 </section>
 {{ end }}
-

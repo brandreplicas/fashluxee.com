@@ -1,4 +1,4 @@
-﻿---
+---
 title: "How to Buy Rare Luxury Pieces Safely: Official Boutiques, Authorized Retailers, and Auction Houses"
 date: 2026-12-16T09:20:00+05:30
 lastmod: 2026-12-16T09:20:00+05:30

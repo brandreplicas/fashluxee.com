@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Affiliate Disclosure"
 description: "How Fashluxee uses affiliate links and maintains editorial independence."
 ---

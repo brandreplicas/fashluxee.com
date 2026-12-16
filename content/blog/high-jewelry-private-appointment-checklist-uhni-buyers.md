@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The High-Jewelry Private Appointment Checklist for UHNI Buyers"
 date: 2026-12-16T09:10:00+05:30
 lastmod: 2026-12-16T09:10:00+05:30

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Editorial Policy"
 description: "Fashluxee editorial standards, sourcing rules, affiliate transparency, and image/rights policy."
 ---

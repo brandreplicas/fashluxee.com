@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Terms"
 description: "Terms of use for Fashluxee."
 ---

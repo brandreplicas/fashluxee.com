@@ -1,4 +1,4 @@
-﻿---
+---
 layout: "contact"
 title: "Contact"
 description: "Request a private luxury buying consultation with Fashluxee via WhatsApp or phone. Independent editorial guidance only."

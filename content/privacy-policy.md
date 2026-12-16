@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Privacy Policy"
 description: "How Fashluxee handles privacy, cookies, analytics, and contact communications."
 ---

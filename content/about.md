@@ -1,4 +1,4 @@
-﻿---
+---
 title: "About"
 description: "Fashluxee is an independent luxury editorial and affiliate guide for UHNI collectors, focused on rare watches, high jewelry, and verified official buying channels."
 ---

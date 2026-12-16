@@ -13,6 +13,9 @@
       <a href="/archive/" class="nav-link{{ if eq .RelPermalink "/archive/" }} is-active{{ end }}">Archive</a>
       <a href="/about/" class="nav-link{{ if eq .RelPermalink "/about/" }} is-active{{ end }}">About</a>
       <a href="/contact/" class="nav-link{{ if eq .RelPermalink "/contact/" }} is-active{{ end }}" data-tour="contact">Contact</a>
+      <form class="nav-search" action="/search/" method="get" role="search">
+        <input class="nav-search-input" type="search" name="q" placeholder="Search..." aria-label="Search the site">
+      </form>
       <button class="theme-toggle theme-toggle-desktop" type="button" data-theme-toggle aria-label="Switch to dark mode"><span class="theme-toggle-dot" aria-hidden="true"></span><span data-theme-label>Dark</span></button>
       <a href="{{ .Site.Params.whatsappLink }}" class="nav-cta" target="_blank" rel="noopener noreferrer" data-track="whatsapp-header">Private Consultation</a>
     </nav>

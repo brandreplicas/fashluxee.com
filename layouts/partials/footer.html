@@ -1,20 +1,20 @@
-<footer class="site-footer">
+﻿<footer class="site-footer">
   <div class="container footer-grid">
     <div>
       <div class="footer-brand">
-        <img src="/img/fashluxee-logo-transformed.png" alt="Fashluxee logo" class="footer-logo">
         <div>
-          <p class="footer-name">Fashluxee</p>
-          <p class="footer-tag">Private luxury editorial</p>
+          <p class="footer-name">{{ .Site.Params.brand }}</p>
+          <p class="footer-tag">{{ .Site.Params.tagline }}</p>
         </div>
       </div>
-      <p class="footer-copy">Independent editorial & affiliate guide for UHNI collectors. We focus on provenance, craftsmanship, and official buying channels.</p>
-      <p class="footer-disclaimer">Fashluxee is not affiliated with, endorsed by, or an authorized dealer of any brand unless explicitly stated in writing. All trademarks belong to their respective owners.</p>
+      <p class="footer-copy">{{ .Site.Params.description }}</p>
+      <p class="footer-disclaimer">{{ .Site.Params.brand }} is not affiliated with, endorsed by, or an authorized dealer of any brand unless explicitly stated in writing. All trademarks belong to their respective owners.</p>
     </div>
     <div>
       <p class="footer-title">Explore</p>
       <ul class="footer-links">
         <li><a href="/blog/">Journal</a></li>
+        <li><a href="/archive/">Archive</a></li>
         <li><a href="/about/">About</a></li>
         <li><a href="/contact/">Contact</a></li>
         <li><a href="/editorial-policy/">Editorial Policy</a></li>
@@ -33,14 +33,15 @@
       <p class="footer-title">Private Contact</p>
       <ul class="footer-links">
         <li><a href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-footer">WhatsApp: {{ .Site.Params.phoneDisplay }}</a></li>
-        <li><a href="{{ .Site.Params.phoneLink }}" data-track="phone-footer">Call: {{ .Site.Params.phoneDisplay }}</a></li>
+        <li><a href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-footer">Call: {{ .Site.Params.phoneDisplay }}</a></li>
       </ul>
       <p class="footer-small">No gallery. No counterfeit goods. Editorial guidance only.</p>
     </div>
   </div>
   <div class="container footer-bottom">
-    <p>© {{ now.Year }} Fashluxee. All rights reserved.</p>
+    <p>&copy; {{ now.Year }} {{ .Site.Params.brand }}. All rights reserved.</p>
     <p>Made for discerning collectors.</p>
   </div>
 </footer>
+
 

@@ -1,26 +1,27 @@
-{{ define "head" }}
+﻿{{ define "head" }}
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"Article",
+  "@type":"BlogPosting",
   "headline":{{ .Title | jsonify }},
-  "description":{{ .Description | jsonify }},
+  "description":{{ (.Description | default .Summary) | plainify | jsonify }},
   "datePublished":"{{ .Date.Format "2006-01-02" }}",
   "dateModified":"{{ .Lastmod.Format "2006-01-02" }}",
-  "author":{"@type":"Organization","name":"Fashluxee Editorial"},
-  "publisher":{"@type":"Organization","name":"Fashluxee","logo":{"@type":"ImageObject","url":"{{ "/img/fashluxee-logo-white-bg-512x512.png" | absURL }}"}} ,
+  "author":{"@type":"Organization","name":"{{ .Site.Params.brand }} Editorial"},
+  "publisher":{"@type":"Organization","name":"{{ .Site.Params.brand }}"},
   "mainEntityOfPage":"{{ .Permalink }}",
-  "image":"{{ .Site.Params.ogImage | absURL }}"
+  "image":{{ with .Params.featuredImage }}{{ . | absURL | jsonify }}{{ else }}{{ .Site.Params.ogImage | absURL | jsonify }}{{ end }}
 }
 </script>
-{{ if .Params.faq }}
+{{ with .Params.faq }}
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"FAQPage",
   "mainEntity":[
-    {{- range $i, $f := .Params.faq -}}{{ if $i }},{{ end }}
-    {"@type":"Question","name":{{ $f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ $f.a | jsonify }}}}
+    {{- range $i, $item := . -}}
+    {{- if $i }},{{ end }}
+    {"@type":"Question","name":{{ $item.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ $item.a | jsonify }}}}
     {{- end -}}
   ]
 }
@@ -29,56 +30,60 @@
 {{ end }}
 
 {{ define "main" }}
-<section class="article-hero">
-  <div class="container">
-    <p class="eyebrow eyebrow-dark">Fashluxee Journal</p>
-    <div class="article-meta">
-      <span>{{ .Date.Format "January 2, 2006" }}</span>
-      <span>{{ .ReadingTime }} min read</span>
-      <span>Editorial guide</span>
+<article class="blog-article">
+  <div class="container article-wrap">
+    <p class="eyebrow eyebrow-dark">{{ .Site.Params.brand }} Journal</p>
+    <h1 class="article-title">{{ .Title }}</h1>
+    <p class="article-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ with .Params.tags }} <span class="dot">·</span> {{ delimit . ", " }}{{ end }}</p>
+    {{ with .Params.featuredImage }}
+    <figure class="article-hero-media">
+      <img src="{{ . }}" alt="{{ $.Title }}" loading="eager">
+    </figure>
+    {{ end }}
+    <div class="disclosure-banner">
+      <strong>Independent editorial note:</strong> {{ .Site.Params.brand }} is an independent luxury editorial/affiliate site. We are not affiliated with or endorsed by any brand and do not claim authorized-dealer status unless stated in writing. Some future links may be affiliate links; if used, they will be clearly labeled. <a href="/affiliate-disclosure/">Read disclosure</a>.
     </div>
-    <h1>{{ .Title }}</h1>
-    <p class="lead">{{ .Description }}</p>
-  </div>
-</section>
-<section class="container article-layout">
-  <article class="prose">
-    <div class="disclosure-box">
-      <strong>Independent editorial note:</strong> Fashluxee is an independent luxury editorial/affiliate site. We are not affiliated with or endorsed by any brand and do not claim authorized-dealer status unless stated in writing. Some future links may be affiliate links; if used, they will be clearly labeled. <a href="/affiliate-disclosure/">Read disclosure</a>.
+    <div class="article-body prose">
+      {{ .Content }}
     </div>
-    {{ .Content }}
 
-    {{ if .Params.faq }}
-    <section class="faq" aria-labelledby="faq-heading">
-      <h2 id="faq-heading">Frequently Asked Questions</h2>
-      {{ range $i, $f := .Params.faq }}
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" aria-controls="faq-{{ $i }}" id="faq-q-{{ $i }}">{{ $f.q }} <span>+</span></button>
-        <div class="faq-a" id="faq-{{ $i }}" role="region" aria-labelledby="faq-q-{{ $i }}"><p>{{ $f.a }}</p></div>
+    {{ with .Params.faq }}
+    <section class="faq-section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-list">
+        {{ range . }}
+        <details class="faq-item">
+          <summary class="faq-q">{{ .q }}</summary>
+          <div class="faq-a"><p>{{ .a }}</p></div>
+        </details>
+        {{ end }}
       </div>
-      {{ end }}
     </section>
     {{ end }}
 
-    <div class="disclosure-box" style="margin-top:28px;">
-      <strong>Need private guidance?</strong> For a discreet consultation on official/authorized buying channels, contact us on <a href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-article">WhatsApp</a> or <a href="{{ .Site.Params.phoneLink }}" data-track="phone-article">call {{ .Site.Params.phoneDisplay }}</a>. No counterfeit sourcing.
+    <div class="article-cta">
+      <p><strong>Need private guidance?</strong> For a discreet consultation on official/authorized buying channels, contact us on <a href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-article">WhatsApp</a> or <a href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-article">call {{ .Site.Params.phoneDisplay }}</a>. No counterfeit sourcing.</p>
     </div>
-  </article>
-  <aside class="article-aside">
-    <div class="aside-box">
-      <h3>On this page</h3>
-      <p>UHNI-focused guidance on provenance, verification, and official acquisition channels.</p>
+  </div>
+</article>
+
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-head"><div><p class="eyebrow eyebrow-dark">Continue reading</p><h2>More from the Journal</h2></div></div>
+    <div class="grid-3">
+      {{ range first 3 (where (where .Site.RegularPages "Section" "blog") "Permalink" "ne" .Permalink) }}
+      <article class="post-card">
+        <a class="post-card-media" href="{{ .RelPermalink }}">
+          {{ with .Params.featuredImage }}<img src="{{ . }}" alt="{{ $.Title }}" loading="lazy">{{ else }}<div class="post-thumb-fallback"><span>Fashluxee Journal</span></div>{{ end }}
+        </a>
+        <div class="post-card-body">
+          <p class="post-card-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Description | default .Summary | plainify | truncate 140 }}</p>
+        </div>
+      </article>
+      {{ end }}
     </div>
-    <div class="aside-box">
-      <h3>Affiliate readiness</h3>
-      <p>When an affiliate partnership is approved, relevant outbound links will be labeled <strong>Affiliate</strong> and disclosed. Until then, links (if any) point to official/verified sources only.</p>
-    </div>
-    <div class="aside-box">
-      <h3>Contact</h3>
-      <p><a href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer">WhatsApp</a><br><a href="{{ .Site.Params.phoneLink }}">Call {{ .Site.Params.phoneDisplay }}</a></p>
-    </div>
-  </aside>
+  </div>
 </section>
 {{ end }}
-
-

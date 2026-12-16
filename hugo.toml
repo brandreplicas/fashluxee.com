@@ -1,8 +1,8 @@
-baseURL = "https://fashluxee.com/"
+﻿baseURL = "https://fashluxee.com/"
 title = "Fashluxee"
 defaultContentLanguage = "en"
 locale = "en-us"
-enableRobotsTXT = true
+enableRobotsTXT = false
 buildFuture = true
 disableKinds = ["taxonomy", "term"]
 
@@ -34,4 +34,5 @@ disableKinds = ["taxonomy", "term"]
   changefreq = "weekly"
   filename = "sitemap.xml"
   priority = 0.5
+
 

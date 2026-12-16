@@ -1,0 +1,21 @@
+﻿{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow eyebrow-dark">Archive</p>
+    <h1>Journal archive</h1>
+    <p class="lead">Every {{ .Site.Params.brand }} editorial, in one place.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="archive-list">
+      {{ range (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+      <a class="archive-item" href="{{ .RelPermalink }}">
+        <span class="archive-date">{{ .Date.Format "Jan 2, 2006" }}</span>
+        <span class="archive-title">{{ .Title }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

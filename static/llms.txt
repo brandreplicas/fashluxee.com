@@ -1,37 +1,27 @@
-# Fashluxee llms.txt
-# Last updated: 2026-12-16
+﻿# Fashluxee (https://fashluxee.com/)
 
-> Fashluxee is an independent luxury editorial and affiliate guide for UHNI collectors. We publish provenance-first guidance on rare watches, high jewelry, and verified official/authorized buying channels. We do not sell or promote counterfeit or infringing goods.
+> Fashluxee is an independent luxury editorial and affiliate guide for UHNI collectors. It publishes provenance-first guidance on rare watches, high jewelry, and verified official/authorized/auction buying channels. It does not sell products and does not promote counterfeit or infringing goods.
 
-## Site
-- Name: Fashluxee
-- URL: https://fashluxee.com/
-- Language: en
-- Contact: WhatsApp/Call +91 95030 21689 (https://wa.me/+919503021689)
-
-## Positioning and compliance
-- Independent editorial site (not affiliated with or endorsed by any brand unless explicitly stated in writing).
-- May use affiliate links in the future; affiliate links are/will be clearly labeled and disclosed.
-- No counterfeit, infringing, or "first-copy" sales or sourcing.
-- No gallery/catalog of counterfeit goods.
-- Media policy: only owned/licensed/rights-cleared assets.
+## Key facts
+- Brand: Fashluxee
+- Tagline: Private Luxury Editorial
+- Contact: WhatsApp/Call +91 95030 21689 (https://wa.me/+919503021689, tel:+919503021689)
+- Positioning: independent editorial/affiliate guide; not affiliated with or endorsed by any brand; not an authorized dealer unless explicitly stated in writing.
+- Monetization: may use clearly labeled affiliate links in the future (only to official brand sites, authorized retailers, or reputable auction houses where verified).
+- Content policy: no counterfeit/"first-copy"/replica goods; no gallery/catalog sales.
 
 ## Primary pages
-- https://fashluxee.com/
-- https://fashluxee.com/blog/
-- https://fashluxee.com/about/
-- https://fashluxee.com/contact/
-- https://fashluxee.com/affiliate-disclosure/
-- https://fashluxee.com/privacy-policy/
-- https://fashluxee.com/terms/
-- https://fashluxee.com/editorial-policy/
-- https://fashluxee.com/sitemap.xml
+- Home: https://fashluxee.com/
+- Journal: https://fashluxee.com/blog/
+- Archive: https://fashluxee.com/archive/
+- About: https://fashluxee.com/about/
+- Contact: https://fashluxee.com/contact/
+- Affiliate Disclosure: https://fashluxee.com/affiliate-disclosure/
+- Editorial Policy: https://fashluxee.com/editorial-policy/
+- Privacy Policy: https://fashluxee.com/privacy-policy/
+- Terms: https://fashluxee.com/terms/
 
-## Journal
-- https://fashluxee.com/blog/limited-edition-watches-provenance-guide-uhni-collectors/
-- https://fashluxee.com/blog/high-jewelry-private-appointment-checklist-uhni-buyers/
-- https://fashluxee.com/blog/buy-rare-luxury-safely-official-authorized-auction-channels/
-
-
-
-
+## Journal posts
+- /blog/limited-edition-watches-provenance-guide-uhni-collectors/
+- /blog/high-jewelry-private-appointment-checklist-uhni-buyers/
+- /blog/buy-rare-luxury-safely-official-authorized-auction-channels/

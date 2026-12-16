@@ -1,4 +1,4 @@
-{{ define "main" }}
+﻿{{ define "main" }}
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow eyebrow-dark">Contact</p>
@@ -13,9 +13,8 @@
       <p class="small">We respond personally. No catalogs, no counterfeit sourcing, no mass sales flow.</p>
       <div class="contact-actions">
         <a class="btn-gold" href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer" data-track="whatsapp-contact-page">WhatsApp {{ .Site.Params.phoneDisplay }}</a>
-        <a class="btn-ghost" href="{{ .Site.Params.phoneLink }}" data-track="phone-contact-page">Call {{ .Site.Params.phoneDisplay }}</a>
+        <a class="btn-ghost" href="{{ .Site.Params.phoneLink | safeURL }}" data-track="phone-contact-page">Call {{ .Site.Params.phoneDisplay }}</a>
       </div>
-      <p class="small" style="margin-top:18px;"><strong>WhatsApp:</strong> <a href="{{ .Site.Params.whatsappLink }}" target="_blank" rel="noopener noreferrer">{{ .Site.Params.phoneDisplay }}</a><br><strong>Phone:</strong> <a href="{{ .Site.Params.phoneLink }}">{{ .Site.Params.phoneDisplay }}</a></p>
     </div>
     <div class="contact-card prose" style="padding:30px;">
       <h3>What we can help with</h3>
@@ -25,12 +24,11 @@
         <li>Private appointment preparation and the right questions to ask</li>
         <li>Editorial guidance on unique, high-demand luxury pieces</li>
       </ul>
-      <p class="small"><strong>Important:</strong> Fashluxee provides independent editorial guidance. We do not sell or source counterfeit or infringing goods and do not claim brand affiliation or authorized-dealer status unless stated in writing.</p>
+      <p class="small"><strong>Important:</strong> {{ .Site.Params.brand }} provides independent editorial guidance. We do not sell or source counterfeit/infringing goods and do not claim brand affiliation or authorized-dealer status unless stated in writing.</p>
     </div>
   </div>
 </section>
 {{ end }}
-
 
 
 

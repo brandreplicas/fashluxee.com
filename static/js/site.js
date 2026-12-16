@@ -1,6 +1,23 @@
-(function(){
+﻿(function(){
   const $ = (s, c=document) => c.querySelector(s);
   const $$ = (s, c=document) => Array.from(c.querySelectorAll(s));
+  // theme
+  const THEME_KEY = 'flx_theme';
+  const applyTheme = (t) => {
+    document.documentElement.setAttribute('data-theme', t);
+    $$('[data-theme-toggle]').forEach(btn => {
+      const dark = t === 'dark';
+      btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      btn.setAttribute('title', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    });
+  };
+  const savedTheme = localStorage.getItem(THEME_KEY) || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  applyTheme(savedTheme);
+  $$('[data-theme-toggle]').forEach(btn => btn.addEventListener('click', () => {
+    const next = (document.documentElement.getAttribute('data-theme') === 'dark') ? 'light' : 'dark';
+    localStorage.setItem(THEME_KEY, next);
+    applyTheme(next);
+  }));
 
   // header / mobile nav
   const navToggle = $('#navToggle');
@@ -114,11 +131,12 @@
   const tourText = $('#tourText');
   const tourStepLabel = $('#tourStepLabel');
   const tourTitle = $('#tourTitle');
+    const brand = (document.body.dataset.brand || 'Fashluxee').trim();
   const steps = [
-    { title:'A private editorial, built for discernment', text:'Fashluxee is an independent luxury editorial for UHNI collectors — focused on rare watches, high jewelry, and verified official buying channels. No counterfeit goods. No gallery sales.', selector:null },
-    { title:'Discover the Journal', text:'Explore UHNI-focused guides on provenance, private appointments, authentication, and safe acquisition channels. New articles are published regularly.', selector:'[data-tour="journal"]' },
-    { title:'Private consultation', text:'Need a discreet buying consultation? Use WhatsApp or call — the same number you already trust.', selector:'[data-tour="contact"]' },
-    { title:'Transparency first', text:'Affiliate relationships are disclosed clearly. Fashluxee is independent and not an authorized dealer unless explicitly stated in writing.', selector:'[data-tour="disclosure"]' }
+    { title:'A private editorial, built for discernment', text: brand + ' is an independent luxury editorial for UHNI collectors - focused on rare watches, high jewelry, and verified official buying channels. No counterfeit goods. No gallery sales.', selector:null },
+    { title:'Discover the Journal', text:'Explore UHNI-focused guides on provenance, private appointments, authentication, and safe acquisition channels. New articles are published regularly.', selector:'[data-tour=" + '"journal"' + "]' },
+    { title:'Private consultation', text:'Need a discreet buying consultation? Use WhatsApp or call - the same trusted number.', selector:'[data-tour=" + '"contact"' + "]' },
+    { title:'Transparency first', text:'Affiliate relationships are disclosed clearly. ' + brand + ' is independent and not an authorized dealer unless explicitly stated in writing.', selector:null }
   ];
   let tourIndex = 0;
   function clearHighlight(){ $$('.tour-highlight').forEach(el=>el.classList.remove('tour-highlight')); }
@@ -153,6 +171,8 @@
     window.gtag('event','contact_click',{event_category:'engagement',event_label:el.getAttribute('data-track')});
   }));
 })();
+
+
 
 
 

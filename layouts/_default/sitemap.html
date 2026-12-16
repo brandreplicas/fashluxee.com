@@ -1,0 +1,40 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow eyebrow-dark">Sitemap</p>
+    <h1>Explore {{ .Site.Params.brand }}</h1>
+    <p class="lead">A complete map of our editorial pages and journal entries.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container sitemap-grid">
+    <div class="sitemap-block">
+      <h2>Main pages</h2>
+      <ul class="sitemap-list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Journal</a></li>
+        <li><a href="/archive/">Archive</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="sitemap-block">
+      <h2>Trust &amp; legal</h2>
+      <ul class="sitemap-list">
+        <li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li>
+        <li><a href="/editorial-policy/">Editorial Policy</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms</a></li>
+      </ul>
+    </div>
+    <div class="sitemap-block sitemap-block-wide">
+      <h2>Journal articles</h2>
+      <ul class="sitemap-list sitemap-list-cols">
+        {{ range (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><span class="sitemap-date">{{ .Date.Format "Jan 2, 2006" }}</span></li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</section>
+{{ end }}

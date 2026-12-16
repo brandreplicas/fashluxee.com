@@ -45,13 +45,8 @@
     "publisher":{"@type":"Organization","name":"{{ .Site.Title }}"}
   }
   </script>
-  <script>
-    (function(){
-      var t = localStorage.getItem('flx_theme');
-      if(!t){ t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
-      document.documentElement.setAttribute('data-theme', t);
-    })();
-  </script>
+  <script src="/js/theme-init.js"></script>
+
   {{ block "head" . }}{{ end }}
 </head>
 <body class="theme-aurum" data-ga4="{{ .Site.Params.ga4 }}" data-meta-pixel="{{ .Site.Params.metaPixel }}" data-brand="{{ .Site.Params.brand }}" data-phone="{{ .Site.Params.phoneDisplay }}">
@@ -62,11 +57,12 @@
   {{ partial "footer.html" . }}
   {{ partial "consent.html" . }}
   {{ partial "tour.html" . }}
-  <button id="backToTop" class="back-to-top" aria-label="Back to top">â†‘</button>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">Ã¢â€ â€˜</button>
   <script src="/js/site.js" defer></script>
   {{ block "scripts" . }}{{ end }}
 </body>
 </html>
+
 
 
 

@@ -1,2 +1,5 @@
-.DS_Store
+﻿.DS_Store
 *.mp3
+public/
+resources/
+.hugo_build.lock

@@ -1,0 +1,17 @@
+﻿{
+  "name": "Fashluxee",
+  "short_name": "Fashluxee",
+  "description": "Independent luxury editorial and affiliate guide for UHNI collectors. Provenance-first insights on rare watches, high jewelry, and official buying channels.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f1ea",
+  "theme_color": "#3d2e1a",
+  "icons": [
+    {
+      "src": "/img/fashluxee-logo-white-bg-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

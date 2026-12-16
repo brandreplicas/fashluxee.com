@@ -1,0 +1,34 @@
+﻿{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow eyebrow-dark">The Journal</p>
+    <h1>Editorial guidance for UHNI collectors.</h1>
+    <p class="lead">Provenance-first insights on rare watches, high jewelry, and verified official buying channels. No counterfeit goods. No infinite scroll.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="grid-3">
+      {{ range .Paginator.Pages }}
+      <a class="card card-link" href="{{ .RelPermalink }}">
+        <p class="meta">{{ .Date.Format "Jan 2, 2006" }} · {{ .ReadingTime }} min read</p>
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Description }}</p>
+        <span class="read-more">Read article</span>
+      </a>
+      {{ end }}
+    </div>
+    {{ if gt .Paginator.TotalPages 1 }}
+    <nav class="pagination" aria-label="Pagination">
+      {{ if .Paginator.HasPrev }}<a class="page-link" href="{{ .Paginator.Prev.URL }}">Previous</a>{{ end }}
+      {{ range .Paginator.Pagers }}
+        <a class="page-num {{ if eq . $.Paginator }}current{{ end }}" href="{{ .URL }}" aria-label="Page {{ .PageNumber }}">{{ .PageNumber }}</a>
+      {{ end }}
+      {{ if .Paginator.HasNext }}<a class="page-link" href="{{ .Paginator.Next.URL }}">Next</a>{{ end }}
+    </nav>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+

@@ -1,0 +1,18 @@
+﻿<header class="site-header" id="siteHeader">
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="Fashluxee home">
+      <img src="/img/fashluxee-logo-transformed.png" alt="Fashluxee logo" class="brand-logo">
+      <span class="brand-name">Fashluxee</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Primary">
+      <a href="/" class="nav-link {{ if .IsHome }}is-active{{ end }}">Home</a>
+      <a href="/blog/" class="nav-link {{ if or (eq .Section "blog") (eq .RelPermalink "/blog/") }}is-active{{ end }}" data-tour="journal">Journal</a>
+      <a href="/about/" class="nav-link {{ if eq .RelPermalink "/about/" }}is-active{{ end }}">About</a>
+      <a href="/contact/" class="nav-link {{ if eq .RelPermalink "/contact/" }}is-active{{ end }}" data-tour="contact">Contact</a>
+      <a href="{{ .Site.Params.whatsappLink }}" class="btn-gold nav-cta" target="_blank" rel="noopener noreferrer" data-track="whatsapp-header">Private Consultation</a>
+    </nav>
+  </div>
+</header>

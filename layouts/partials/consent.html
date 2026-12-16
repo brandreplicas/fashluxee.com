@@ -1,0 +1,21 @@
+﻿<div class="consent-banner" id="consentBanner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+  <div class="consent-inner">
+    <div>
+      <p class="consent-title">Privacy & Tracking Preferences</p>
+      <p class="consent-text">We use local storage for site preferences and, with your consent, analytics/marketing tags (GA4 and Meta Pixel) to understand performance. You can accept, reject, or manage settings. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+    </div>
+    <div class="consent-actions">
+      <button class="btn-ghost" id="consentReject" type="button">Reject</button>
+      <button class="btn-ghost" id="consentManage" type="button">Manage</button>
+      <button class="btn-gold" id="consentAccept" type="button">Accept</button>
+    </div>
+  </div>
+  <div class="consent-manage" id="consentManagePanel" hidden>
+    <label class="consent-check"><input type="checkbox" checked disabled> Essential (required)</label>
+    <label class="consent-check"><input type="checkbox" id="consentAnalytics"> Analytics (Google Analytics 4)</label>
+    <label class="consent-check"><input type="checkbox" id="consentMarketing"> Marketing (Meta Pixel)</label>
+    <div class="consent-actions">
+      <button class="btn-gold" id="consentSave" type="button">Save preferences</button>
+    </div>
+  </div>
+</div>

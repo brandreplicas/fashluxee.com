@@ -76,14 +76,14 @@ The safest acquisition path depends on whether you are buying primary or seconda
 
 Before wiring funds or confirming a purchase:
 
-- [ ] Reference/serial identity verified
-- [ ] Edition details confirmed in writing
-- [ ] Condition report reviewed (case, dial, movement, bracelet)
-- [ ] Service history reviewed
-- [ ] Set completeness confirmed (box/papers/certificates)
-- [ ] Seller channel verified (official/authorized/reputable)
-- [ ] Total cost checked (taxes, duties, shipping, insurance)
-- [ ] Insurance and secure storage arranged
+- Reference/serial identity verified
+- Edition details confirmed in writing
+- Condition report reviewed (case, dial, movement, bracelet)
+- Service history reviewed
+- Set completeness confirmed (box/papers/certificates)
+- Seller channel verified (official/authorized/reputable)
+- Total cost checked (taxes, duties, shipping, insurance)
+- Insurance and secure storage arranged
 
 ## 6) Red flags that justify walking away
 

@@ -86,23 +86,39 @@
     </div>
 
     <nav class="post-nav" aria-label="Previous and next article">
-      <div class="post-nav-item post-nav-prev">
-        {{ with .PrevInSection }}
-        <a class="post-nav-link" href="{{ .RelPermalink }}">
-          <span class="post-nav-label">Previous article</span>
-          <span class="post-nav-title">{{ .Title }}</span>
-        </a>
-        {{ else }}
-        <span class="post-nav-empty"></span>
-        {{ end }}
+      <div class="post-nav-head">
+        <p class="eyebrow eyebrow-dark">Keep reading</p>
+        <p class="post-nav-head-title">More from the Journal</p>
       </div>
-      <div class="post-nav-item post-nav-next">
-        {{ with .NextInSection }}
-        <a class="post-nav-link" href="{{ .RelPermalink }}">
-          <span class="post-nav-label">Next article</span>
-          <span class="post-nav-title">{{ .Title }}</span>
-        </a>
-        {{ end }}
+      <div class="post-nav-grid">
+        <div class="post-nav-item post-nav-prev">
+          {{ with .PrevInSection }}
+          <a class="post-nav-link" href="{{ .RelPermalink }}">
+            <span class="post-nav-label"><span class="post-nav-arrow" aria-hidden="true">&larr;</span> Previous article</span>
+            <span class="post-nav-title">{{ .Title }}</span>
+            <span class="post-nav-meta">{{ .Date.Format "Jan 2, 2006" }} <span class="dot">|</span> {{ .ReadingTime }} min read</span>
+          </a>
+          {{ else }}
+          <div class="post-nav-empty" aria-hidden="true">
+            <span class="post-nav-label">Previous article</span>
+            <span class="post-nav-title post-nav-title-muted">You are at the beginning</span>
+          </div>
+          {{ end }}
+        </div>
+        <div class="post-nav-item post-nav-next">
+          {{ with .NextInSection }}
+          <a class="post-nav-link" href="{{ .RelPermalink }}">
+            <span class="post-nav-label">Next article <span class="post-nav-arrow" aria-hidden="true">&rarr;</span></span>
+            <span class="post-nav-title">{{ .Title }}</span>
+            <span class="post-nav-meta">{{ .Date.Format "Jan 2, 2006" }} <span class="dot">|</span> {{ .ReadingTime }} min read</span>
+          </a>
+          {{ else }}
+          <div class="post-nav-empty post-nav-empty-end" aria-hidden="true">
+            <span class="post-nav-label">Next article</span>
+            <span class="post-nav-title post-nav-title-muted">You are up to date</span>
+          </div>
+          {{ end }}
+        </div>
       </div>
     </nav>
   </div>

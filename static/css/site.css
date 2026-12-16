@@ -90,10 +90,11 @@ button{font:inherit}
 .read-more{display:inline-block;margin-top:16px;color:var(--gold-dark);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid rgba(169,130,63,.4)}
 .center-cta{margin-top:30px}
 .split{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
-.check-list{list-style:none;margin:16px 0 0;padding:0}
-.check-list li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+.check-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
+.check-list li{position:relative;padding:12px 0 12px 34px;border-bottom:1px solid var(--line);color:var(--ink-soft);line-height:1.85}
 .check-list li:last-child{border-bottom:0}
-.check-list li::before{content:"-";position:absolute;left:0;color:var(--gold)}
+.check-list li::before{content:"";position:absolute;left:0;top:1.05em;width:14px;height:14px;border:1px solid var(--gold);background:transparent}
+.check-list li::after{content:"";position:absolute;left:4px;top:1.22em;width:7px;height:4px;border-left:1.5px solid var(--gold-dark);border-bottom:1.5px solid var(--gold-dark);transform:rotate(-45deg)}
 
 /* Screenshots */
 .shots-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
@@ -111,6 +112,15 @@ button{font:inherit}
 .prose h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:1.35rem;margin:26px 0 8px;color:var(--ink)}
 .prose p,.prose li{color:var(--ink-soft);line-height:1.95}
 .prose a{color:var(--gold-dark);text-underline-offset:3px}
+.prose ul,.prose ol{margin:18px 0 24px;padding:0;list-style:none;display:grid;gap:10px}
+.prose ul li,.prose ol li{position:relative;padding-left:28px;color:var(--ink-soft);line-height:1.9}
+.prose ul li::before{content:"";position:absolute;left:2px;top:.78em;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg);background:transparent}
+.prose ol{counter-reset:prose-counter}
+.prose ol li{counter-increment:prose-counter;padding-left:38px}
+.prose ol li::before{content:counter(prose-counter, decimal-leading-zero);position:absolute;left:0;top:.1em;color:var(--gold-dark);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.05rem;line-height:1.6}
+.prose li strong{color:var(--ink)}
+.prose blockquote{margin:24px 0;padding:20px 24px;background:var(--bg-2);border-left:2px solid var(--gold);color:var(--ink-soft)}
+.prose blockquote p{margin:0}
 .article-wrap{max-width:900px}
 .article-meta{display:flex;flex-wrap:wrap;gap:10px 16px;margin-bottom:16px;color:var(--muted);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}
 .dot{color:var(--gold)}
@@ -119,12 +129,22 @@ button{font:inherit}
 .disclosure-banner{margin:24px 0;padding:16px 18px;background:var(--bg-2);border-left:2px solid var(--gold);color:var(--ink-soft);font-size:.92rem}
 .article-body{margin-top:28px}
 .article-cta{margin-top:34px;padding:22px;background:var(--card);border:1px solid var(--line)}
-.faq-section{margin-top:48px}
-.faq-list{border-top:1px solid var(--line)}
-.faq-item{border-bottom:1px solid var(--line)}
-.faq-q{padding:16px 0;cursor:pointer;color:var(--ink);font-weight:500}
-.faq-a{padding:0 0 18px;color:var(--ink-soft)}
-.faq-a p{margin:0}
+.faq-section{margin-top:56px;padding-top:8px}
+.faq-section .eyebrow{margin-bottom:10px}
+.faq-section h2{margin:0 0 10px;font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;color:var(--ink)}
+.faq-intro{margin:0 0 24px;color:var(--ink-soft);max-width:720px}
+.faq-list{display:grid;gap:12px;border-top:0}
+.faq-item{border:1px solid var(--line);background:var(--card);padding:0;transition:border-color .2s ease, box-shadow .2s ease}
+.faq-item[open]{border-color:rgba(169,130,63,.45);box-shadow:var(--shadow)}
+.faq-q{padding:18px 52px 18px 20px;cursor:pointer;color:var(--ink);font-weight:500;font-size:1rem;line-height:1.6;list-style:none;position:relative}
+.faq-q::-webkit-details-marker{display:none}
+.faq-q::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);color:var(--gold-dark);font-size:1.2rem;line-height:1;font-weight:400}
+.faq-item[open] .faq-q::after{content:"-"}
+.faq-q:hover{color:var(--gold-dark)}
+.faq-a{border-top:1px solid var(--line);margin:0 20px;padding:16px 0 20px;color:var(--ink-soft)}
+.faq-a p{margin:0;line-height:1.9}
+.faq-item[open] .faq-q{padding-bottom:16px}
+.faq-q:focus-visible{outline:2px solid rgba(169,130,63,.35);outline-offset:-2px}
 .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .contact-card-pad{padding:30px}
 
@@ -296,7 +316,9 @@ button{font:inherit}
 .aside-panel{background:var(--bg-2);border:1px solid var(--line);padding:30px}
 .aside-panel h3{margin:0 0 14px;font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:1.6rem;color:var(--ink)}
 .aside-panel p{color:var(--ink-soft);margin:0 0 16px}
-.check-list.compact li{padding:8px 0 8px 18px}
+.check-list.compact li{padding:10px 0 10px 32px}
+.check-list.compact li::before{top:.95em}
+.check-list.compact li::after{top:1.12em}
 
 /* Guide cards */
 .guide-card{display:block;background:var(--card);border:1px solid var(--line);padding:28px;text-decoration:none;box-shadow:var(--shadow);transition:.2s ease;height:100%}
@@ -343,6 +365,16 @@ button{font:inherit}
 /* Journal cards richer */
 .post-card-meta .pill{margin-right:6px}
 .post-card-body .read-more{margin-top:auto;padding-top:14px}
+.post-card-body h3 a:hover{color:var(--gold-dark)}
+.post-card:hover .post-card-media img{transform:scale(1.01)}
+.post-card-media img{transition:transform .35s ease}
+.post-card-media{overflow:hidden}
+.guide-card,.post-card,.featured-card,.search-result,.sitemap-block,.contact-card,.archive-item-wrap{position:relative}
+.section-head h2 em,.section-head h2 .serif{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500}
+.page-hero-banner .lead,.hero-lead{font-size:1.04rem}
+.article-body > p:first-child{font-size:1.04rem;color:var(--ink)}
+.article-body h2{margin-top:42px}
+.article-body h3{margin-top:30px}
 
 /* Article extras */
 .article-kicker{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}

@@ -59,12 +59,14 @@
 
     {{ with .Params.faq }}
     <section class="faq-section" id="faq">
+      <p class="eyebrow eyebrow-dark">Questions, answered</p>
       <h2>Frequently asked questions</h2>
+      <p class="faq-intro">Clear answers to the questions collectors usually ask before making a decision.</p>
       <div class="faq-list">
-        {{ range . }}
-        <details class="faq-item">
-          <summary class="faq-q">{{ .q }}</summary>
-          <div class="faq-a"><p>{{ .a }}</p></div>
+        {{ range $i, $item := . }}
+        <details class="faq-item"{{ if eq $i 0 }} open{{ end }}>
+          <summary class="faq-q">{{ $item.q }}</summary>
+          <div class="faq-a"><p>{{ $item.a }}</p></div>
         </details>
         {{ end }}
       </div>

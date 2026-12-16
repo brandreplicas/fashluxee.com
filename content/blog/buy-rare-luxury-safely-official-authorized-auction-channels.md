@@ -9,19 +9,19 @@ keywords: ["buy rare luxury safely", "authorized luxury retailer", "official bra
 tags: ["buying-channels", "provenance", "UHNI"]
 categories: ["Buying Guides"]
 faq:
-  - q: "What is the safest channel to buy a rare luxury piece?"
+  - q: "What is the safest channel to buy a rare luxury piece"
     a: "For new pieces, official brand boutiques and authorized retailers are usually the safest. For rare secondary-market pieces, reputable auction houses or established dealers with written authentication and return policies are preferred."
-  - q: "How do I verify an authorized retailer?"
+  - q: "How do I verify an authorized retailer"
     a: "Check the retailer against the brand's official website or contact the brand directly. Do not rely only on marketplace claims, social media bios, or paid ads."
-  - q: "Are auction houses safe for UHNI collectors?"
+  - q: "Are auction houses safe for UHNI collectors"
     a: "Top auction houses can be excellent for rare pieces, but you still need to review condition reports, estimates, buyer's premiums, provenance, and post-sale terms before bidding."
-  - q: "Does Fashluxee provide affiliate links?"
+  - q: "Does Fashluxee provide affiliate links"
     a: "Fashluxee may add affiliate links in the future only after partnerships are approved. Any affiliate links will be clearly labeled. Editorial guidance remains independent."
 ---
 
 ## The safest purchase is a verified process
 
-Rare luxury is a market where confidence is often priced in. UHNI collectors are not only buying an object — they are buying authenticity, documentation, serviceability, and future liquidity. The channel you choose determines how much of that confidence is real.
+Rare luxury is a market where confidence is often priced in. UHNI collectors are not only buying an object - they are buying authenticity, documentation, serviceability, and future liquidity. The channel you choose determines how much of that confidence is real.
 
 This guide compares the three main legitimate channels for rare watches and high jewelry: **official boutiques, authorized retailers, and reputable auction houses**.
 

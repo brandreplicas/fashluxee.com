@@ -8,7 +8,7 @@
 - State: Planning decisions captured; implementation not started
 
 ## Confirmed decisions
-- Contact: **WhatsApp chat + tel only**. Keep `https://wa.me/+919503021689?...` and `tel:+919503021689`. No email, no WhatsApp community/channel links.
+- Contact: **WhatsApp chat + tel only**. Keep `https://wa.me/+919503021689 ` and `tel:+919503021689`. No email, no WhatsApp community/channel links.
 - Content: **New blogs, no replica content. No gallery page.**
 - Old existing URLs (including `/gallery/` and old replica blog URLs): **return 404**.
 - Positioning: **Independent luxury editorial/affiliate site**. Link to official brand sites / authorized retailers only where verified. Fashluxee does **not** claim authorized-dealer or brand affiliation unless written proof exists.
@@ -22,7 +22,7 @@
 - Site must be fully prepared for affiliate insertion (link slots, disclosure, tracking, compliant CTAs) without waiting for every affiliate approval.
 
 ## Content strategy (affiliate-link ready)
-- Editorial-first UHNI angles (compliant): craftsmanship/heritage, limited editions, buying considerations, appointment/private-client buying etiquette, authenticity/verification checklist, care/storage/insurance/travel, “where to buy official” guides (verified sources only).
+- Editorial-first UHNI angles (compliant): craftsmanship/heritage, limited editions, buying considerations, appointment/private-client buying etiquette, authenticity/verification checklist, care/storage/insurance/travel, "where to buy official" guides (verified sources only).
 - No replica/first-copy/dupe/1:1/imitation language or products. No gallery/catalog sales flow.
 - No brand/product images/videos unless rights-cleared. v1 visual assets limited to owned logo + owned WhatsApp chat screenshot + generic licensed/own luxury visuals.
 - Every post/page includes: clear editorial purpose, disclosure block, CTA to WhatsApp/tel for inquiry, sources/credits, updated date.
@@ -85,7 +85,7 @@ Reference repos inspected: `luxeforall.in` has named dealer/retailer lists; `lux
 - Do not publish affiliate links without approved agreement; label affiliate links and use required sponsored attributes.
 - Do not claim Fashluxee is an authorized dealer/brand-affiliated unless written proof exists.
 - No unlicensed brand/product media. Use owned logo + owned WhatsApp screenshot only unless rights are confirmed.
-- “UHNI unique products” content must remain editorial/informational and point to official/authorized sources only.
+- "UHNI unique products" content must remain editorial/informational and point to official/authorized sources only.
 - Static site has no SQL DB; SQLi risk is mainly N/A. Focus on XSS/CSP/headers/supply-chain/script hygiene and edge WAF/rate limiting for DDoS.
 
 ## Next actions

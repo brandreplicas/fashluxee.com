@@ -22,9 +22,9 @@
   <link rel="manifest" href="/manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/aurum.css">
-  <link rel="stylesheet" href="/css/site.css">
+  <link href="https://fonts.googleapis.com/css2family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/aurum.css?v=20261216h">
+  <link rel="stylesheet" href="/css/site.css?v=20261216h">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -45,7 +45,7 @@
     "publisher":{"@type":"Organization","name":"{{ .Site.Title }}"}
   }
   </script>
-  <script src="/js/theme-init.js"></script>
+  <script src="/js/theme-init.js?v=20261216h"></script>
 
   {{ block "head" . }}{{ end }}
 </head>
@@ -57,8 +57,8 @@
   {{ partial "footer.html" . }}
   {{ partial "consent.html" . }}
   {{ partial "tour.html" . }}
-  <button id="backToTop" class="back-to-top" aria-label="Back to top">Ã¢â€ â€˜</button>
-  <script src="/js/site.js" defer></script>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">^</button>
+  <script src="/js/site.js?v=20261216h" defer></script>
   {{ block "scripts" . }}{{ end }}
 </body>
 </html>

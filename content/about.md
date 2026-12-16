@@ -6,7 +6,7 @@ description: "Fashluxee is an independent luxury editorial and affiliate guide f
 
 Fashluxee is a private luxury editorial and affiliate guide built for UHNI collectors. We focus on unique, high-demand pieces where provenance, authenticity, and buying channel matter as much as design.
 
-For more than a decade, we have helped clients navigate luxury buying decisions across social platforms. This website brings that experience into a controlled, editorial environment — so collectors can access clear guidance before making high-value decisions.
+For more than a decade, we have helped clients navigate luxury buying decisions across social platforms. This website brings that experience into a controlled, editorial environment - so collectors can access clear guidance before making high-value decisions.
 
 ## What we do
 

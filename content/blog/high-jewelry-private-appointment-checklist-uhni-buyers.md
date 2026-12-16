@@ -9,19 +9,19 @@ keywords: ["high jewelry buying guide", "private appointment jewelry", "UHNI jew
 tags: ["high-jewelry", "provenance", "UHNI"]
 categories: ["Jewelry"]
 faq:
-  - q: "What should I ask for during a high-jewelry private appointment?"
+  - q: "What should I ask for during a high-jewelry private appointment"
     a: "Ask for stone certificates (where applicable), hallmarking/metal details, itemized invoice, provenance or ownership history, treatment disclosures, and written return/service/warranty terms before you commit."
-  - q: "Are certificates enough to confirm a high-jewelry purchase?"
+  - q: "Are certificates enough to confirm a high-jewelry purchase"
     a: "Certificates are essential but not sufficient alone. You should also verify the piece itself matches the paperwork, inspect craftsmanship and setting quality, and buy through an official or highly reputable verified channel."
-  - q: "How can I protect privacy during a high-value jewelry purchase?"
+  - q: "How can I protect privacy during a high-value jewelry purchase"
     a: "Request a private appointment, limit attendees, confirm secure payment and insured delivery options in advance, and avoid sharing unnecessary personal details beyond what is required for invoicing and compliance."
-  - q: "Can Fashluxee source jewelry for me?"
+  - q: "Can Fashluxee source jewelry for me"
     a: "Fashluxee provides independent editorial guidance and consultation on official/authorized channels. We do not sell or source counterfeit items and do not claim brand affiliation unless stated in writing."
 ---
 
 ## High jewelry deserves a slower decision
 
-A private appointment can feel effortless by design — champagne, velvet trays, perfect lighting. But for UHNI buyers, the real luxury is control: control over information, documentation, and risk. High jewelry should be assessed with the same discipline you would apply to any major acquisition.
+A private appointment can feel effortless by design - champagne, velvet trays, perfect lighting. But for UHNI buyers, the real luxury is control: control over information, documentation, and risk. High jewelry should be assessed with the same discipline you would apply to any major acquisition.
 
 Use this checklist to make the appointment work for you, not the sales moment.
 
@@ -57,15 +57,15 @@ Never review the jewelry and the documents separately. Match them side by side.
 - Comfort and weight for intended use
 - Hair/fabric snag risk
 - Versatility with your wardrobe and existing collection
-- Serviceability (can it be repaired/resized by official channels?)
+- Serviceability (can it be repaired/resized by official channels)
 
 ## Provenance and channel verification
 
 For one-of-one or historically important pieces, provenance matters. Ask:
 
-- Ownership/history documentation available?
-- Original purchase invoice or archive references?
-- For pre-owned: who authenticated it, and what guarantee is written?
+- Ownership/history documentation available
+- Original purchase invoice or archive references
+- For pre-owned: who authenticated it, and what guarantee is written
 
 For channel safety, prioritize **official brand boutiques** or **verified authorized retailers**. If considering auction or pre-owned dealers, review their authentication process, return terms, and buyer protections in writing.
 

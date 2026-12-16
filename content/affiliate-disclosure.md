@@ -10,7 +10,7 @@ If you click an affiliate link and make a purchase or booking with a third party
 
 ## Our rules
 
-- **Clear labeling:** Affiliate links will be clearly labeled as “Affiliate” or disclosed on the page.
+- **Clear labeling:** Affiliate links will be clearly labeled as "Affiliate" or disclosed on the page.
 - **No pay-for-placement opinions:** Affiliate relationships do not determine our editorial conclusions or recommendations.
 - **No brand affiliation claims:** Fashluxee is not affiliated with, endorsed by, or an authorized dealer of any brand unless explicitly stated in writing.
 - **Official/verified channels only:** We aim to link to official brand sites, authorized retailers, or reputable auction channels where verified.

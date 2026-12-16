@@ -26,6 +26,9 @@ disableKinds = ["taxonomy", "term"]
 [markup.goldmark.renderer]
   unsafe = false
 
+[markup.goldmark.extensions.typographer]
+  disable = true
+
 [outputs]
   home = ["HTML", "RSS"]
   section = ["HTML", "RSS"]

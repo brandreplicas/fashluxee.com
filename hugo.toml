@@ -5,6 +5,7 @@ locale = "en-us"
 enableRobotsTXT = false
 buildFuture = true
 disableKinds = ["taxonomy", "term"]
+paginate = 6
 
 [pagination]
   pagerSize = 6

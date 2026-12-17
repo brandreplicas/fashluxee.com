@@ -1,4 +1,4 @@
-baseURL = "https://fashluxee.com/"
+﻿baseURL = "https://fashluxee.com/"
 title = "Fashluxee"
 defaultContentLanguage = "en"
 locale = "en-us"
@@ -30,13 +30,17 @@ paginate = 6
 [markup.goldmark.extensions.typographer]
   disable = true
 
+[outputFormats.LLMSTXT]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS", "JSON", "LLMSTXT"]
   section = ["HTML", "RSS"]
 
 [sitemap]
   changefreq = "weekly"
   filename = "sitemap.xml"
   priority = 0.5
-
-

@@ -1,0 +1,27 @@
+# {{ .Site.Params.brand }} ({{ .Site.BaseURL }})
+
+> Fashluxee is a private buying consultation for luxury watches, handbags, and fine jewelry. It publishes practical buying guides and helps buyers verify sellers, documents, and official buying channels before they commit. It does not sell products and does not promote counterfeit or infringing goods.
+
+## Key facts
+- Brand: {{ .Site.Params.brand }}
+- Tagline: {{ .Site.Params.tagline }}
+- Contact: WhatsApp/Call {{ .Site.Params.phoneDisplay }} ({{ .Site.Params.whatsappLink }}, {{ .Site.Params.phoneLink }})
+- Positioning: independent buying consultation and editorial guide; not affiliated with or endorsed by any brand; not an authorized dealer unless explicitly stated in writing.
+- Monetization: may use clearly labeled affiliate links in the future (only to official brand sites, authorized retailers, or reputable auction houses where verified).
+- Content policy: no counterfeit/"first-copy"/replica goods; no gallery/catalog sales.
+
+## Primary pages
+- Home: {{ .Site.BaseURL }}
+- Buying Guides: {{ "blog/" | absURL }}
+- Archive: {{ "archive/" | absURL }}
+- About: {{ "about/" | absURL }}
+- Contact: {{ "contact/" | absURL }}
+- Affiliate Disclosure: {{ "affiliate-disclosure/" | absURL }}
+- Editorial Policy: {{ "editorial-policy/" | absURL }}
+- Privacy Policy: {{ "privacy-policy/" | absURL }}
+- Terms: {{ "terms/" | absURL }}
+
+## Buying guides
+{{- range (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+- {{ .RelPermalink }}
+{{- end }}

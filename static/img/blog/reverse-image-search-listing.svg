@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Reverse image search and listing checks illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7F2E8"/><stop offset="100%" stop-color="#E6DACA"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#B89A63" stroke-opacity=".13"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3D2E1A">Check the photo before you trust the listing</text>
+  <text x="800" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">REVERSE IMAGE &amp; LISTING CHECKS</text>
+  <g transform="translate(280 260)" filter="url(#shadow)">
+    <rect width="360" height="280" rx="12" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect x="22" y="22" width="316" height="190" rx="6" fill="#EFE6D3" stroke="#D8C9A8"/>
+    <path d="M70 180 L130 110 L180 150 L220 120 L290 180 Z" fill="#DCCFAF" stroke="#B89A63" stroke-width="2"/>
+    <circle cx="120" cy="80" r="22" fill="#F6F0E2" stroke="#B89A63" stroke-width="2"/>
+    <text x="180" y="250" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#5A4A35">Listing photo</text>
+  </g>
+  <g transform="translate(760 300)" filter="url(#shadow)">
+    <circle cx="130" cy="130" r="120" fill="none" stroke="#8A6A2F" stroke-width="10"/>
+    <line x1="215" y1="215" x2="320" y2="320" stroke="#8A6A2F" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="130" cy="130" r="86" fill="#FBF8F2" stroke="#C8A86A" stroke-width="2"/>
+    <path d="M90 150 L120 110 L150 140 L180 120" fill="none" stroke="#B89A63" stroke-width="3"/>
+  </g>
+  <g transform="translate(1040 240)" filter="url(#shadow)">
+    <rect width="300" height="120" rx="10" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.2"/>
+    <text x="24" y="45" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#A06A2A">Match found on other sites</text>
+    <text x="24" y="78" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#5A4A35">Same photo, different seller</text>
+  </g>
+  <g transform="translate(1040 400)" filter="url(#shadow)">
+    <rect width="300" height="120" rx="10" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.2"/>
+    <text x="24" y="45" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#5A7A4A">No exact matches</text>
+    <text x="24" y="78" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#5A4A35">Still verify seller &amp; item</text>
+  </g>
+</svg>

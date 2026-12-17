@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Watch collection insurance illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7F2E8"/><stop offset="100%" stop-color="#E5D8C0"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#B89A63" stroke-opacity=".13"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3D2E1A">Protect the collection before something happens</text>
+  <text x="800" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">WATCH COLLECTION INSURANCE</text>
+  <g transform="translate(800 470)">
+    <path d="M0 -260 L230 -175 L230 20 C230 180 110 300 0 360 C-110 300 -230 180 -230 20 L-230 -175 Z" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="3" filter="url(#shadow)"/>
+    <path d="M0 -205 L175 -138 L175 18 C175 142 84 236 0 286 C-84 236 -175 142 -175 18 L-175 -138 Z" fill="none" stroke="#C8A86A" stroke-width="2"/>
+    <g transform="translate(0 10)">
+      <circle cx="0" cy="0" r="95" fill="#F7F2E8" stroke="#8A6A2F" stroke-width="3"/>
+      <circle cx="0" cy="0" r="76" fill="none" stroke="#C8A86A" stroke-width="2"/>
+      <path d="M0 14 V-52" stroke="#3D2E1A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-8 8 L38 -18" stroke="#8A6A2F" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="6" fill="#8A6A2F"/>
+      <rect x="-20" y="-130" width="40" height="28" rx="4" fill="#EADFC8" stroke="#8A6A2F" stroke-width="2"/>
+      <rect x="-20" y="102" width="40" height="28" rx="4" fill="#EADFC8" stroke="#8A6A2F" stroke-width="2"/>
+    </g>
+  </g>
+  <g transform="translate(260 560)" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#5A4A35">
+    <text x="0" y="0">Coverage</text><text x="0" y="34">Appraisal</text><text x="0" y="68">Records</text>
+  </g>
+  <g transform="translate(1180 560)" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#5A4A35" text-anchor="end">
+    <text x="0" y="0">Theft</text><text x="0" y="34">Loss</text><text x="0" y="68">Damage</text>
+  </g>
+</svg>

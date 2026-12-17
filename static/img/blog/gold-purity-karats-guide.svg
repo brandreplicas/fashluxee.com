@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Gold purity and karat hallmark illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F8F1E2"/><stop offset="100%" stop-color="#E8D6AE"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#B89A63" stroke-opacity=".13"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3D2E1A">Know the gold before you trust the stamp</text>
+  <text x="800" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">PURITY, KARATS &amp; HALLMARKS</text>
+  <g transform="translate(260 260)" filter="url(#shadow)">
+    <circle cx="150" cy="150" r="150" fill="#F3E2B8" stroke="#A97F2C" stroke-width="4"/>
+    <circle cx="150" cy="150" r="122" fill="none" stroke="#C9A24A" stroke-width="2"/>
+    <text x="150" y="138" text-anchor="middle" font-family="Georgia,serif" font-size="62" fill="#6E4E12">18K</text>
+    <text x="150" y="182" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#7A5A1A" letter-spacing="2">750</text>
+  </g>
+  <g transform="translate(700 220)" filter="url(#shadow)">
+    <rect width="620" height="470" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="620" height="68" rx="14" fill="#F1E8D6"/><rect y="52" width="620" height="16" fill="#F1E8D6"/>
+    <text x="310" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#3D2E1A">Purity marks (examples)</text>
+    <g font-family="Arial,Helvetica,sans-serif" fill="#5A4A35" font-size="24">
+      <text x="50" y="130">24K</text><text x="170" y="130">999</text><text x="320" y="130" fill="#7A6A55">Highest purity gold</text>
+      <line x1="40" y1="152" x2="580" y2="152" stroke="#D8C9A8"/>
+      <text x="50" y="194">22K</text><text x="170" y="194">916</text><text x="320" y="194" fill="#7A6A55">Common in jewellery</text>
+      <line x1="40" y1="216" x2="580" y2="216" stroke="#D8C9A8"/>
+      <text x="50" y="258">18K</text><text x="170" y="258">750</text><text x="320" y="258" fill="#7A6A55">75% pure gold</text>
+      <line x1="40" y1="280" x2="580" y2="280" stroke="#D8C9A8"/>
+      <text x="50" y="322">14K</text><text x="170" y="322">585</text><text x="320" y="322" fill="#7A6A55">58.5% pure gold</text>
+      <line x1="40" y1="344" x2="580" y2="344" stroke="#D8C9A8"/>
+      <text x="50" y="400" fill="#8A6A2F" font-size="18" letter-spacing="2">ALWAYS CHECK LOCAL HALLMARK RULES</text>
+    </g>
+  </g>
+</svg>

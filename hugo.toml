@@ -7,7 +7,7 @@ buildFuture = true
 disableKinds = ["taxonomy", "term"]
 
 [pagination]
-  pagerSize = 4
+  pagerSize = 6
   path = "page"
 
 [params]

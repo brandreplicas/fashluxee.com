@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Traveling with high value watch customs illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7F2E8"/><stop offset="100%" stop-color="#E4DACA"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#B89A63" stroke-opacity=".13"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3D2E1A">Travel prepared: documents, declaration, security</text>
+  <text x="800" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">HIGH-VALUE WATCH TRAVEL</text>
+  <g transform="translate(260 280)" filter="url(#shadow)">
+    <rect x="120" y="0" width="260" height="70" rx="16" fill="none" stroke="#8A6A2F" stroke-width="4"/>
+    <rect x="0" y="50" width="500" height="360" rx="18" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect x="220" y="50" width="60" height="360" fill="#EFE3C8" stroke="#D8C9A8"/>
+    <rect x="0" y="200" width="500" height="54" fill="#EFE3C8" stroke="#D8C9A8"/>
+    <text x="250" y="460" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#5A4A35">Secure carry</text>
+  </g>
+  <g transform="translate(910 210)" filter="url(#shadow)">
+    <rect width="400" height="520" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="400" height="68" rx="14" fill="#F1E8D6"/><rect y="52" width="400" height="16" fill="#F1E8D6"/>
+    <text x="200" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#3D2E1A">Travel Documents</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#5A4A35">
+      <g transform="translate(40 130)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.4"/><text x="38" y="2">Purchase proof / receipt</text></g>
+      <g transform="translate(40 185)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.4"/><text x="38" y="2">Serial / reference photo</text></g>
+      <g transform="translate(40 240)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.4"/><text x="38" y="2">Insurance details</text></g>
+      <g transform="translate(40 295)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.4"/><text x="38" y="2">Customs declaration rules checked</text></g>
+      <g transform="translate(40 350)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.4"/><text x="38" y="2">Return-home proof ready</text></g>
+    </g>
+    <g transform="translate(200 450)"><circle cx="0" cy="0" r="42" fill="none" stroke="#A06A2A" stroke-width="3"/><text x="0" y="8" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#A06A2A" letter-spacing="2">OK</text></g>
+  </g>
+</svg>

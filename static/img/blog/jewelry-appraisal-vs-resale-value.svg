@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Jewelry appraisal vs resale value illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7F2E8"/><stop offset="100%" stop-color="#E6DACA"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#B89A63" stroke-opacity=".13"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3D2E1A">Appraisal and resale value are not the same</text>
+  <text x="800" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">JEWELRY VALUATION CONTEXT</text>
+  <g transform="translate(240 220)" filter="url(#shadow)">
+    <rect width="480" height="520" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="480" height="66" rx="14" fill="#F1E8D6"/><rect y="52" width="480" height="14" fill="#F1E8D6"/>
+    <text x="240" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#3D2E1A">Insurance Appraisal</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#5A4A35">
+      <text x="44" y="140">Purpose: coverage / replacement</text>
+      <text x="44" y="190">Based on: retail replacement context</text>
+      <text x="44" y="240">Used for: policy scheduling</text>
+      <text x="44" y="290">Updated: periodically</text>
+      <text x="44" y="360" fill="#8A6A2F" font-size="18" letter-spacing="2">ASK FOR</text>
+      <text x="44" y="398">Scope, date, appraiser details</text>
+    </g>
+  </g>
+  <g transform="translate(880 220)" filter="url(#shadow)">
+    <rect width="480" height="520" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="480" height="66" rx="14" fill="#F1E8D6"/><rect y="52" width="480" height="14" fill="#F1E8D6"/>
+    <text x="240" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#3D2E1A">Resale / Market Value</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#5A4A35">
+      <text x="44" y="140">Purpose: sell / liquidate</text>
+      <text x="44" y="190">Based on: current buyer demand</text>
+      <text x="44" y="240">Used for: offers, consignment, auction</text>
+      <text x="44" y="290">Changes: with market &amp; condition</text>
+      <text x="44" y="360" fill="#8A6A2F" font-size="18" letter-spacing="2">ASK FOR</text>
+      <text x="44" y="398">Comparable offers, fees, net payout</text>
+    </g>
+  </g>
+  <g transform="translate(800 470)">
+    <circle cx="0" cy="0" r="46" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5" filter="url(#shadow)"/>
+    <text x="0" y="8" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#8A6A2F">!=</text>
+  </g>
+</svg>

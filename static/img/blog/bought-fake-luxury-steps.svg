@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Steps after buying a fake luxury item illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F6F1E8"/><stop offset="100%" stop-color="#E9DDC8"/></linearGradient>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#A98A52" stroke-opacity=".13"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3D2E1A">If you bought a fake, act fast and document everything</text>
+  <text x="800" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">EVIDENCE, REPORT, RECOVER</text>
+  <g transform="translate(240 260)" filter="url(#shadow)">
+    <rect width="300" height="360" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <text x="150" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#3D2E1A">1. Stop</text>
+    <circle cx="150" cy="170" r="74" fill="none" stroke="#A06A2A" stroke-width="5"/>
+    <path d="M98 222 L202 118" stroke="#A06A2A" stroke-width="6" stroke-linecap="round"/>
+    <rect x="118" y="138" width="64" height="64" rx="8" fill="none" stroke="#8A6A2F" stroke-width="3"/>
+    <text x="150" y="300" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#5A4A35">Stop using / reselling</text>
+  </g>
+  <g transform="translate(650 260)" filter="url(#shadow)">
+    <rect width="300" height="360" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <text x="150" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#3D2E1A">2. Evidence</text>
+    <rect x="78" y="100" width="144" height="180" rx="8" fill="#F6F0E2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <line x1="100" y1="140" x2="200" y2="140" stroke="#C8A86A" stroke-width="3"/><line x1="100" y1="170" x2="200" y2="170" stroke="#C8A86A" stroke-width="3"/><line x1="100" y1="200" x2="175" y2="200" stroke="#C8A86A" stroke-width="3"/>
+    <circle cx="205" cy="250" r="28" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <path d="M205 236 v14 l10 6" fill="none" stroke="#8A6A2F" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="150" y="320" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#5A4A35">Photos, receipts, messages</text>
+  </g>
+  <g transform="translate(1060 260)" filter="url(#shadow)">
+    <rect width="300" height="360" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <text x="150" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#3D2E1A">3. Report</text>
+    <path d="M150 100 L220 126 L220 200 C220 248 188 286 150 310 C112 286 80 248 80 200 L80 126 Z" fill="#F6F0E2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <path d="M128 206 L146 224 L176 184" fill="none" stroke="#8A6A2F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="320" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#5A4A35">Bank, platform, authorities</text>
+  </g>
+</svg>

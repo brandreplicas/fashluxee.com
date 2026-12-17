@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Auction condition report illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7F2E8"/><stop offset="100%" stop-color="#E8DCC6"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#B89A63" stroke-opacity=".13"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3D2E1A">Read the condition report before you bid</text>
+  <text x="800" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">AUCTION WATCH CONDITION REPORT</text>
+  <g transform="translate(300 200)" filter="url(#shadow)">
+    <rect width="560" height="580" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="560" height="72" rx="14" fill="#F1E8D6"/><rect y="56" width="560" height="16" fill="#F1E8D6"/>
+    <text x="38" y="46" font-family="Georgia,serif" font-size="32" fill="#3D2E1A">Condition Report</text>
+    <g font-family="Arial,Helvetica,sans-serif" fill="#5A4A35" font-size="21">
+      <text x="38" y="124" fill="#8A6A2F" font-size="16" letter-spacing="2">LOT / REFERENCE</text><text x="38" y="152">Lot 00 · Ref. 0000</text>
+      <line x1="38" y1="174" x2="522" y2="174" stroke="#D8C9A8"/>
+      <text x="38" y="214" fill="#8A6A2F" font-size="16" letter-spacing="2">CASE / DIAL / MOVEMENT</text>
+      <text x="38" y="246">Light wear, dial original, runs at time of cataloguing</text>
+      <line x1="38" y1="270" x2="522" y2="270" stroke="#D8C9A8"/>
+      <text x="38" y="310" fill="#8A6A2F" font-size="16" letter-spacing="2">NOTES / LIMITATIONS</text>
+      <text x="38" y="342">No guarantee of future performance</text>
+      <text x="38" y="372">Recommend inspection by specialist</text>
+      <line x1="38" y1="398" x2="522" y2="398" stroke="#D8C9A8"/>
+      <g transform="translate(38 442)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.4"/><text x="38" y="2">Read notes &amp; disclaimers</text></g>
+      <g transform="translate(38 486)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.4"/><text x="38" y="2">Ask questions before bidding</text></g>
+      <g transform="translate(38 530)"><rect x="0" y="-18" width="24" height="24" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/><path d="M4 -6 l7 7 13 -16" fill="none" stroke="#8A6A2F" stroke-width="2.4"/><text x="38" y="2">Inspect in person when possible</text></g>
+    </g>
+  </g>
+  <g transform="translate(1020 360)" filter="url(#shadow)">
+    <rect x="90" y="0" width="260" height="360" rx="18" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect x="110" y="40" width="220" height="150" rx="6" fill="#F1E8D6" stroke="#D8C9A8"/>
+    <circle cx="220" cy="300" r="120" fill="#F7F2E8" stroke="#8A6A2F" stroke-width="3"/>
+    <circle cx="220" cy="300" r="98" fill="none" stroke="#C8A86A" stroke-width="2"/>
+    <path d="M220 315 V250" stroke="#3D2E1A" stroke-width="6" stroke-linecap="round"/><path d="M212 306 L258 274" stroke="#8A6A2F" stroke-width="4" stroke-linecap="round"/><circle cx="220" cy="300" r="7" fill="#8A6A2F"/>
+    <circle cx="430" cy="330" r="70" fill="none" stroke="#8A6A2F" stroke-width="8"/>
+    <line x1="480" y1="382" x2="540" y2="445" stroke="#8A6A2F" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

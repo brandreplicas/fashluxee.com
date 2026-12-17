@@ -144,6 +144,41 @@ For online purchases, save:
 
 Also record an unboxing video for high-value items. It helps if there is a condition dispute.
 
+## Document condition on delivery
+
+This one habit protects you in return and "not as described" disputes.
+
+When the item arrives:
+1. Record a continuous unboxing video (package label, opening, full item).
+2. Take close-up photos of serial/reference/hallmarks/stamps (as relevant).
+3. Photograph accessories, box, papers, certificates, and tags.
+4. Keep all packaging until you are sure you will keep the item.
+5. If there is an issue, report it in writing immediately.
+
+Do not remove protective seals/tags until you understand the return rules.
+
+## International or high-value remote purchases
+
+Cross-border purchases add extra risk:
+
+- Return shipping can be expensive and slow.
+- You may pay duties/taxes that are not refundable.
+- Insurance during return shipping may be your responsibility.
+- Currency conversion and bank fees can reduce your refund.
+
+Before paying, ask:
+
+```text
+For international returns, please confirm:
+- Who pays return shipping and insurance?
+- Are customs duties/taxes refundable?
+- Which address should returns go to?
+- What documents are needed for customs on return?
+- Will refunds be issued in full original amount or minus fees?
+```
+
+If answers are unclear, treat the purchase as higher risk.
+
 ## If the seller says "No returns"
 
 That is not automatically a deal-breaker, but it changes your risk.

@@ -157,6 +157,37 @@ Official reporting options (checked December 17, 2026):
 
 Use your local consumer/fraud reporting channel if outside the U.S.
 
+## Extra checks people skip
+
+### Check the username and contact details
+Search the seller's phone number, username, email, and business name. Scammers often reuse the same identity across platforms.
+
+### Check the full story
+Ask simple questions and see if answers stay consistent:
+- Where was it purchased?
+- Why selling?
+- What is included?
+- Any service/repair history?
+
+A fake seller often gives vague or changing answers.
+
+### Check the platform protections
+Buying through a platform with clear dispute policies is usually safer than a random DM. But platform presence alone is not proof. Read how disputes work before you pay.
+
+### Be careful with "too perfect" proof
+A scammer can send stolen videos/photos too. That is why proof of possession should be combined with identity checks, payment safety, and document checks.
+
+## When to walk away (no debate)
+
+Walk away immediately if:
+- seller refuses any verifiable proof
+- they insist on crypto/bank transfer to a personal account only
+- they rush you with a countdown
+- they avoid written invoice/terms
+- they ask you to move off-platform and break normal process
+
+There will always be another listing. There is no safe deal you have to rush into blindly.
+
 ## A simple message to ask the seller
 
 ```text

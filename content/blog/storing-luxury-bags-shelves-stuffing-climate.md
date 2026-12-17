@@ -199,6 +199,48 @@ If you have 3-10 bags, this is enough:
 
 Simple systems work because you actually follow them.
 
+## After rain, spills, or a long day out
+
+What you do before storage matters.
+
+- If the bag got wet, blot gently with a soft dry cloth. Let it air-dry naturally in shade.
+- Do not use a hair dryer, heater, or direct sun.
+- Do not store while damp.
+- For spills (makeup/oil/ink), avoid random home hacks. Check brand care guidance or a qualified cleaner.
+- Let perfume/sanitizer marks be checked early before they set.
+
+A bag put away damp is how musty smell and mildew start.
+
+## Seasonal rotation
+
+If you rotate bags by season:
+
+- Clean and check each bag before putting it away.
+- Re-stuff so shape does not collapse over months.
+- Keep silica gel fresh in humid seasons.
+- Air-check stored bags occasionally.
+- Keep the most delicate/light-colored bags in separate dust bags.
+
+## Travel packing tips for bags
+
+- Stuff the bag lightly to hold shape.
+- Place in a breathable dust bag.
+- Put it in the middle of the suitcase, not crushed at edges.
+- Keep hardware from rubbing against leather.
+- Carry very high-value bags in cabin when possible.
+
+## When to use a professional
+
+Use a qualified bag care/restoration professional for:
+- mold or persistent odor
+- dye transfer
+- ink/oil stains
+- cracked or very dry leather
+- structural sagging
+- exotic skins you are unsure about
+
+Do not experiment with harsh cleaners on luxury leather.
+
 ## Final word
 
 Good bag storage is not fancy. It is just shape, space, and climate. Keep bags upright, lightly stuffed, in breathable dust bags, away from heat and moisture.

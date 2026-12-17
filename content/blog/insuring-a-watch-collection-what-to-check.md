@@ -62,12 +62,12 @@ This is useful even if you never make a claim.
 
 Keep a secure folder with:
 
-- [ ] Purchase invoice/receipt
-- [ ] Warranty card/papers photos
-- [ ] Service receipts
-- [ ] Appraisal/valuation (if you have one)
-- [ ] Photos and serial/reference record
-- [ ] Insurance schedule or policy endorsement
+-  Purchase invoice/receipt
+-  Warranty card/papers photos
+-  Service receipts
+-  Appraisal/valuation (if you have one)
+-  Photos and serial/reference record
+-  Insurance schedule or policy endorsement
 
 ### 3) Ask your insurer the right questions
 
@@ -181,13 +181,13 @@ Do not choose on premium alone. A cheap policy with the wrong gap is not cheap.
 
 Once a year (or at renewal), do this:
 
-- [ ] Update inventory (new purchases/sold pieces)
-- [ ] Refresh photos for key watches
-- [ ] Check serial/reference records are stored safely
-- [ ] Review current values/appraisals where needed
-- [ ] Confirm policy limits still match collection value
-- [ ] Confirm travel/storage cover still fits your lifestyle
-- [ ] Save insurer confirmation emails/PDFs
+-  Update inventory (new purchases/sold pieces)
+-  Refresh photos for key watches
+-  Check serial/reference records are stored safely
+-  Review current values/appraisals where needed
+-  Confirm policy limits still match collection value
+-  Confirm travel/storage cover still fits your lifestyle
+-  Save insurer confirmation emails/PDFs
 
 This takes 30-60 minutes and keeps your records claim-ready.
 

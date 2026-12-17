@@ -154,13 +154,13 @@ Small parts cause big cosmetic damage.
 
 You do not need to micromanage. Just check monthly or every few weeks:
 
-- [ ] Bag still holds shape (adjust stuffing if needed)
-- [ ] No musty smell
-- [ ] No moisture/mildew spots
-- [ ] No color transfer
-- [ ] Hardware not pressing into leather
-- [ ] Dust bag clean and dry
-- [ ] Room not too humid
+-  Bag still holds shape (adjust stuffing if needed)
+-  No musty smell
+-  No moisture/mildew spots
+-  No color transfer
+-  Hardware not pressing into leather
+-  Dust bag clean and dry
+-  Room not too humid
 
 If a bag smells musty, do not ignore it. Air it in a dry, shaded place and reassess.
 
@@ -168,12 +168,12 @@ If a bag smells musty, do not ignore it. Air it in a dry, shaded place and reass
 
 Before storing a bag after use:
 
-- [ ] Empty all contents
-- [ ] Remove crumbs/dust from interior
-- [ ] Wipe exterior gently with a suitable dry/soft cloth
-- [ ] Let it dry fully if exposed to rain or moisture
-- [ ] Clean hands before handling light leather
-- [ ] Add stuffing and dust bag
+-  Empty all contents
+-  Remove crumbs/dust from interior
+-  Wipe exterior gently with a suitable dry/soft cloth
+-  Let it dry fully if exposed to rain or moisture
+-  Clean hands before handling light leather
+-  Add stuffing and dust bag
 
 Never store a damp bag.
 

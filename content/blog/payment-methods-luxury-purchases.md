@@ -152,15 +152,15 @@ Banks and regulators repeatedly warn customers about frauds involving impersonat
 
 Use this before every high-value purchase:
 
-- [ ] Seller identity verified through official/independent sources
-- [ ] Exact item and condition documented
-- [ ] Invoice/purchase agreement received
-- [ ] Total price including fees/taxes/shipping confirmed
-- [ ] Payment recipient name matches seller
-- [ ] Payment details verified independently (not just chat)
-- [ ] Deposit/refund terms written (if any)
-- [ ] Delivery/collection plan confirmed
-- [ ] Receipts and messages saved
+-  Seller identity verified through official/independent sources
+-  Exact item and condition documented
+-  Invoice/purchase agreement received
+-  Total price including fees/taxes/shipping confirmed
+-  Payment recipient name matches seller
+-  Payment details verified independently (not just chat)
+-  Deposit/refund terms written (if any)
+-  Delivery/collection plan confirmed
+-  Receipts and messages saved
 
 ## Quick comparison by situation
 

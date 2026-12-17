@@ -176,14 +176,14 @@ If the proof is missing, pause no matter which type you prefer.
 
 ## Side-by-side checklist
 
-- [ ] Seller clearly disclosed natural vs lab-grown
-- [ ] Reputable lab report provided
-- [ ] Report number verified on official lab site
-- [ ] 4Cs and measurements match the report
-- [ ] Inscription matches (if applicable)
-- [ ] Total price is clear
-- [ ] Return policy is written
-- [ ] Purchase choice matches my goal (not pressure)
+-  Seller clearly disclosed natural vs lab-grown
+-  Reputable lab report provided
+-  Report number verified on official lab site
+-  4Cs and measurements match the report
+-  Inscription matches (if applicable)
+-  Total price is clear
+-  Return policy is written
+-  Purchase choice matches my goal (not pressure)
 
 ## Final word
 

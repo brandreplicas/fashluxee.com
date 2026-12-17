@@ -172,14 +172,14 @@ If the seller cannot support a vintage claim, treat it as a risk.
 
 ## Quick checklist
 
-- [ ] Species/material clearly identified
-- [ ] Seller identity verified
-- [ ] Country of origin and shipping route known
-- [ ] CITES/permit needs checked with official sources
-- [ ] Documents reviewed before payment
-- [ ] Invoice is complete and accurate
-- [ ] No false customs declaration requested
-- [ ] Return/refund terms written
+-  Species/material clearly identified
+-  Seller identity verified
+-  Country of origin and shipping route known
+-  CITES/permit needs checked with official sources
+-  Documents reviewed before payment
+-  Invoice is complete and accurate
+-  No false customs declaration requested
+-  Return/refund terms written
 
 ## Final word
 

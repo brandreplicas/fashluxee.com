@@ -87,13 +87,13 @@ Do not assume a “750” stamp means the same thing as a full legal hallmark in
 
 Before paying for gold jewelry:
 
-- [ ] Ask for the purity mark (e.g., 18K/750, 22K/916)
-- [ ] Ask what the local legal hallmark should look like
-- [ ] Check the hallmark with a loupe (or ask the seller to show it clearly)
-- [ ] Ask for an invoice that states metal purity and item description
-- [ ] Confirm return policy and any certification details in writing
-- [ ] If in India, ask for BIS-hallmarked jewellery and verify HUID as applicable
-- [ ] If buying abroad, ask how the country’s hallmark system works
+-  Ask for the purity mark (e.g., 18K/750, 22K/916)
+-  Ask what the local legal hallmark should look like
+-  Check the hallmark with a loupe (or ask the seller to show it clearly)
+-  Ask for an invoice that states metal purity and item description
+-  Confirm return policy and any certification details in writing
+-  If in India, ask for BIS-hallmarked jewellery and verify HUID as applicable
+-  If buying abroad, ask how the country’s hallmark system works
 
 ## Questions to ask the seller
 
@@ -153,12 +153,12 @@ In India, BIS also explains hallmarking as third-party assurance of purity; when
 
 After purchase, keep:
 
-- [ ] Invoice with seller legal name and date
-- [ ] Purity/fineness stated on invoice (18K/750 etc.)
-- [ ] Gross/net weight and stone details (if any)
-- [ ] Hallmark photo (clear close-up)
-- [ ] Certificate/HUID details where applicable
-- [ ] Return/exchange/buyback terms in writing
+-  Invoice with seller legal name and date
+-  Purity/fineness stated on invoice (18K/750 etc.)
+-  Gross/net weight and stone details (if any)
+-  Hallmark photo (clear close-up)
+-  Certificate/HUID details where applicable
+-  Return/exchange/buyback terms in writing
 
 This helps for insurance, resale, repair, or disputes later.
 

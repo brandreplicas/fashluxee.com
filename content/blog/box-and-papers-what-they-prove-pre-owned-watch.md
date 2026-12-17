@@ -192,13 +192,13 @@ If the watch is right, the papers are a plus. If the watch is wrong, the papers 
 
 ## Checklist before you pay
 
-- [ ] I know exactly what "full set" includes
-- [ ] Serial/reference on papers matches the watch
-- [ ] Retailer/seller details are verifiable
-- [ ] Photos/video of watch and papers are clear
-- [ ] Service/parts/polishing history was asked about
-- [ ] Independent inspection is allowed
-- [ ] Price reflects missing documents (if any)
+-  I know exactly what "full set" includes
+-  Serial/reference on papers matches the watch
+-  Retailer/seller details are verifiable
+-  Photos/video of watch and papers are clear
+-  Service/parts/polishing history was asked about
+-  Independent inspection is allowed
+-  Price reflects missing documents (if any)
 
 ## How Fashluxee can help
 

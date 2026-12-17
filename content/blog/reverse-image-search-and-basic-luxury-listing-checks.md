@@ -130,16 +130,16 @@ Tip: test more than one image from the listing. Scammers sometimes mix one stole
 
 ## Red flags checklist
 
-- [ ] Same photos appear on other listings/sites
-- [ ] Seller avoids video or fresh photos
-- [ ] Price is far below market with urgency
-- [ ] Seller pushes off-platform chat/payment
-- [ ] No clear business identity
-- [ ] Vague model/condition details
-- [ ] Refuses written invoice/return terms
-- [ ] Payment method has no buyer protection
-- [ ] "Friend/courier will deliver" story feels odd
-- [ ] You feel rushed
+-  Same photos appear on other listings/sites
+-  Seller avoids video or fresh photos
+-  Price is far below market with urgency
+-  Seller pushes off-platform chat/payment
+-  No clear business identity
+-  Vague model/condition details
+-  Refuses written invoice/return terms
+-  Payment method has no buyer protection
+-  "Friend/courier will deliver" story feels odd
+-  You feel rushed
 
 If you tick 2-3 of these, pause. If you tick more, walk away.
 

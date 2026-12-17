@@ -166,23 +166,23 @@ When the purpose is not simple personal use, get country-specific advice before 
 
 ```text
 Before travel:
-- [ ] Photo of watch (front/back/clasp/serial or reference)
-- [ ] Purchase receipt / warranty card copy / appraisal / insurance record
-- [ ] Serial/reference noted privately
-- [ ] Customs rules checked for departure, transit, destination
-- [ ] Insurance coverage confirmed for travel
-- [ ] Watch packed in carry-on or worn on wrist
+-  Photo of watch (front/back/clasp/serial or reference)
+-  Purchase receipt / warranty card copy / appraisal / insurance record
+-  Serial/reference noted privately
+-  Customs rules checked for departure, transit, destination
+-  Insurance coverage confirmed for travel
+-  Watch packed in carry-on or worn on wrist
 
 During travel:
-- [ ] Watch never in checked baggage
-- [ ] Watch secured during airport screening
-- [ ] No real-time public posting of watch + location
-- [ ] Hotel safe used when not wearing
+-  Watch never in checked baggage
+-  Watch secured during airport screening
+-  No real-time public posting of watch + location
+-  Hotel safe used when not wearing
 
 Returning home:
-- [ ] Proof of prior ownership ready if asked
-- [ ] New purchases declared where required
-- [ ] Receipts for any abroad purchases kept
+-  Proof of prior ownership ready if asked
+-  New purchases declared where required
+-  Receipts for any abroad purchases kept
 ```
 
 ## Common mistakes

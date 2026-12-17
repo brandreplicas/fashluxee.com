@@ -147,13 +147,13 @@ What to do:
 
 ## A simple authorized-retailer checklist
 
-- [ ] I found the retailer on the brand's official website
-- [ ] Store name and address match exactly
-- [ ] Phone/website details match
-- [ ] The location is authorized for sales (not service-only)
-- [ ] Legal invoice name matches the business
-- [ ] Payment beneficiary matches the business
-- [ ] Warranty/return terms are in writing
+-  I found the retailer on the brand's official website
+-  Store name and address match exactly
+-  Phone/website details match
+-  The location is authorized for sales (not service-only)
+-  Legal invoice name matches the business
+-  Payment beneficiary matches the business
+-  Warranty/return terms are in writing
 
 ## Authorized retailer vs other sellers
 

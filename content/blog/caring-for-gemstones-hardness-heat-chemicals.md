@@ -130,12 +130,12 @@ Especially for pearls and softer stones, this matters a lot.
 
 ## Storage checklist (simple but effective)
 
-- [ ] Store pieces separately (soft pouches or lined compartments)
-- [ ] Keep diamonds away from softer gems
-- [ ] Use padded boxes for travel
-- [ ] Keep pieces dry and away from direct heat/sun
-- [ ] Fasten chains/clasps to prevent tangles
-- [ ] Do not store heavy items on top of delicate pieces
+-  Store pieces separately (soft pouches or lined compartments)
+-  Keep diamonds away from softer gems
+-  Use padded boxes for travel
+-  Keep pieces dry and away from direct heat/sun
+-  Fasten chains/clasps to prevent tangles
+-  Do not store heavy items on top of delicate pieces
 
 ## Travel and daily-wear habits
 
@@ -179,11 +179,11 @@ This is enough for most people.
 When you travel with jewelry, damage usually happens during packing and rushed routines.
 
 Carry a small care kit:
-- [ ] Soft lint-free cloth
-- [ ] Small zip pouches (one piece per pouch)
-- [ ] Padded jewelry case/roll
-- [ ] Small soft brush (optional)
-- [ ] A note/list of pieces you packed
+-  Soft lint-free cloth
+-  Small zip pouches (one piece per pouch)
+-  Padded jewelry case/roll
+-  Small soft brush (optional)
+-  A note/list of pieces you packed
 
 Travel habits:
 - Do not throw jewelry loose into a toiletry bag.

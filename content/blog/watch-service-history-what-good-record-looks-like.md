@@ -247,13 +247,13 @@ Good records help the next buyer trust you. They also help you make better decis
 
 ## Final checklist
 
-- [ ] Service provider is identifiable
-- [ ] Date is clear
-- [ ] Record matches the exact watch
-- [ ] Work performed is specific
-- [ ] Replaced parts are disclosed
-- [ ] Pressure test/warranty noted where relevant
-- [ ] Seller allows independent inspection
+-  Service provider is identifiable
+-  Date is clear
+-  Record matches the exact watch
+-  Work performed is specific
+-  Replaced parts are disclosed
+-  Pressure test/warranty noted where relevant
+-  Seller allows independent inspection
 
 ## How Fashluxee can help
 

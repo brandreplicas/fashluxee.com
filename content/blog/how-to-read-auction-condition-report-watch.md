@@ -143,13 +143,13 @@ Do not skip this. This section tells you what the report does not promise. It of
 
 Before you bid, confirm:
 
-- [ ] I read the full condition report, not just the lot title
-- [ ] I read the lot description and conditions of sale
-- [ ] I checked case, dial, hands, movement, bracelet notes
-- [ ] I noted any replacement/refinished parts
-- [ ] I understood the disclaimers
-- [ ] I asked for extra photos/videos where needed
-- [ ] I added buyer's premium, taxes, shipping, service costs to my max bid
+-  I read the full condition report, not just the lot title
+-  I read the lot description and conditions of sale
+-  I checked case, dial, hands, movement, bracelet notes
+-  I noted any replacement/refinished parts
+-  I understood the disclaimers
+-  I asked for extra photos/videos where needed
+-  I added buyer's premium, taxes, shipping, service costs to my max bid
 
 ## Questions to email the auction house
 

@@ -186,13 +186,13 @@ Ask about the appraiser's credentials, method, and whether they are independent 
 
 ## Checklist: ask these before you trust any number
 
-- [ ] What is the purpose of this value?
-- [ ] What date is it based on?
-- [ ] Is this replacement, resale, or fair market?
-- [ ] What method/comparables were used?
-- [ ] Are fees/taxes/commissions included or excluded?
-- [ ] Is the appraiser/valuer independent?
-- [ ] Is the document detailed enough to be useful?
+-  What is the purpose of this value?
+-  What date is it based on?
+-  Is this replacement, resale, or fair market?
+-  What method/comparables were used?
+-  Are fees/taxes/commissions included or excluded?
+-  Is the appraiser/valuer independent?
+-  Is the document detailed enough to be useful?
 
 ## Final word
 

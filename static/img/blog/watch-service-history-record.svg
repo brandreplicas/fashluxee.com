@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Watch service history record checklist illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F2E8"/>
+      <stop offset="100%" stop-color="#E8DCC6"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#B89A63" stroke-opacity=".14"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <circle cx="1280" cy="180" r="220" fill="#C9AA6A" fill-opacity=".08"/>
+  <circle cx="260" cy="760" r="260" fill="#8A6A2F" fill-opacity=".05"/>
+
+  <!-- service record card -->
+  <g transform="translate(220 170)" filter="url(#shadow)">
+    <rect width="620" height="560" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="620" height="74" rx="14" fill="#F1E8D6"/>
+    <rect y="58" width="620" height="16" fill="#F1E8D6"/>
+    <text x="38" y="47" font-family="Georgia,serif" font-size="32" fill="#3D2E1A">Service Record</text>
+    <g font-family="Arial,Helvetica,sans-serif" fill="#5A4A35">
+      <text x="38" y="130" font-size="18" fill="#8A6A2F" letter-spacing="2">REFERENCE / SERIAL</text>
+      <text x="38" y="160" font-size="26" fill="#3D2E1A">Ref. 0000 · Serial ####</text>
+      <line x1="38" y1="190" x2="582" y2="190" stroke="#D8C9A8"/>
+      <text x="38" y="235" font-size="18" fill="#8A6A2F" letter-spacing="2">SERVICE DATE</text>
+      <text x="340" y="235" font-size="18" fill="#8A6A2F" letter-spacing="2">PROVIDER</text>
+      <text x="38" y="268" font-size="24">2022-06-14</text>
+      <text x="340" y="268" font-size="24">Authorized service</text>
+      <line x1="38" y1="295" x2="582" y2="295" stroke="#D8C9A8"/>
+      <text x="38" y="340" font-size="18" fill="#8A6A2F" letter-spacing="2">WORK PERFORMED</text>
+      <text x="38" y="376" font-size="22">Full service, seals replaced</text>
+      <text x="38" y="408" font-size="22">Movement regulated, pressure test</text>
+      <line x1="38" y1="438" x2="582" y2="438" stroke="#D8C9A8"/>
+      <g transform="translate(38 486)">
+        <rect x="0" y="-20" width="26" height="26" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/>
+        <path d="M5 -7 l8 8 14 -18" fill="none" stroke="#8A6A2F" stroke-width="2.6"/>
+        <text x="42" y="2" font-size="23">Parts replaced documented</text>
+      </g>
+      <g transform="translate(340 486)">
+        <rect x="0" y="-20" width="26" height="26" rx="4" fill="none" stroke="#8A6A2F" stroke-width="2"/>
+        <path d="M5 -7 l8 8 14 -18" fill="none" stroke="#8A6A2F" stroke-width="2.6"/>
+        <text x="42" y="2" font-size="23">Warranty noted</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- watch / movement -->
+  <g transform="translate(1130 450)">
+    <circle cx="0" cy="0" r="235" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="3" filter="url(#shadow)"/>
+    <circle cx="0" cy="0" r="205" fill="none" stroke="#C8A86A" stroke-width="2"/>
+    <circle cx="0" cy="0" r="170" fill="none" stroke="#B89A63" stroke-opacity=".35"/>
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#B89A63" stroke-opacity=".45" stroke-width="2"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#8A6A2F" stroke-opacity=".5" stroke-width="2"/>
+    <g stroke="#8A6A2F" stroke-linecap="round">
+      <line x1="0" y1="-185" x2="0" y2="-152" stroke-width="5"/>
+      <line x1="0" y1="185" x2="0" y2="152" stroke-width="5"/>
+      <line x1="-185" y1="0" x2="-152" y2="0" stroke-width="5"/>
+      <line x1="185" y1="0" x2="152" y2="0" stroke-width="5"/>
+      <line x1="130" y1="-130" x2="110" y2="-110" stroke-width="3"/>
+      <line x1="-130" y1="-130" x2="-110" y2="-110" stroke-width="3"/>
+      <line x1="130" y1="130" x2="110" y2="110" stroke-width="3"/>
+      <line x1="-130" y1="130" x2="-110" y2="110" stroke-width="3"/>
+    </g>
+    <!-- gear teeth suggestion -->
+    <g fill="none" stroke="#C8A86A" stroke-width="2">
+      <circle cx="78" cy="-62" r="28"/>
+      <circle cx="-82" cy="70" r="34"/>
+    </g>
+    <path d="M0 28V-102" stroke="#3D2E1A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-16 12L86 -44" stroke="#8A6A2F" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="10" fill="#8A6A2F"/>
+    <circle cx="0" cy="0" r="4" fill="#F7F2E8"/>
+  </g>
+
+  <g transform="translate(900 700)">
+    <path d="M0 0 L180 0 L150 54 L30 54 Z" fill="#EADFC8" stroke="#8A6A2F" stroke-width="2"/>
+    <text x="90" y="34" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#5A4A35">verify &middot; record &middot; keep</text>
+  </g>
+  <text x="220" y="120" font-family="Georgia,serif" font-size="44" fill="#3D2E1A">A good service record protects value</text>
+  <text x="220" y="152" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">WATCH SERVICE HISTORY</text>
+</svg>

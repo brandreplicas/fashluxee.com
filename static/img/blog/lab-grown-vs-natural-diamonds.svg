@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Lab-grown vs natural diamonds comparison illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#E8DCC8"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#B89A63" stroke-opacity=".13"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3D2E1A" flood-opacity=".15"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="800" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3D2E1A">Lab-grown vs natural diamonds</text>
+  <text x="800" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">SAME MATERIAL, DIFFERENT ORIGIN &amp; MARKET</text>
+
+  <!-- left: natural -->
+  <g transform="translate(220 210)" filter="url(#shadow)">
+    <rect width="500" height="520" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="500" height="64" rx="14" fill="#F1E8D6"/><rect y="50" width="500" height="14" fill="#F1E8D6"/>
+    <text x="250" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#3D2E1A">Natural</text>
+    <g transform="translate(250 210)">
+      <!-- diamond shape -->
+      <polygon points="0,-110 78,-58 78,30 0,108 -78,30 -78,-58" fill="#EEF5F8" stroke="#8A6A2F" stroke-width="2.5"/>
+      <polygon points="0,-110 0,108" fill="none" stroke="#B89A63" stroke-width="1.2"/>
+      <polygon points="-78,-58 78,-58" fill="none" stroke="#B89A63" stroke-width="1.2"/>
+      <polygon points="-78,-58 0,10 78,-58" fill="none" stroke="#B89A63" stroke-width="1.2"/>
+      <polygon points="-78,30 0,10 78,30" fill="none" stroke="#B89A63" stroke-width="1.2"/>
+      <polygon points="0,-110 -40,-58 0,10 40,-58" fill="#F8FBFD" fill-opacity=".7" stroke="#B89A63" stroke-width="1"/>
+      <path d="M-110 140 C-60 160 60 160 110 140" fill="none" stroke="#8A6A2F" stroke-width="2"/>
+      <path d="M-90 160 C-50 176 50 176 90 160" fill="none" stroke="#C8A86A" stroke-width="1.5"/>
+      <text x="0" y="196" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#7A6A55" letter-spacing="1">FORMED UNDERGROUND</text>
+    </g>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#5A4A35">
+      <text x="48" y="430">• Geological origin</text>
+      <text x="48" y="464">• Finite natural supply</text>
+      <text x="48" y="498">• Origin report matters</text>
+    </g>
+  </g>
+
+  <!-- right: lab-grown -->
+  <g transform="translate(880 210)" filter="url(#shadow)">
+    <rect width="500" height="520" rx="14" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5"/>
+    <rect width="500" height="64" rx="14" fill="#F1E8D6"/><rect y="50" width="500" height="14" fill="#F1E8D6"/>
+    <text x="250" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#3D2E1A">Lab-grown</text>
+    <g transform="translate(250 210)">
+      <polygon points="0,-110 78,-58 78,30 0,108 -78,30 -78,-58" fill="#EEF5F8" stroke="#8A6A2F" stroke-width="2.5"/>
+      <polygon points="0,-110 0,108" fill="none" stroke="#B89A63" stroke-width="1.2"/>
+      <polygon points="-78,-58 78,-58" fill="none" stroke="#B89A63" stroke-width="1.2"/>
+      <polygon points="-78,-58 0,10 78,-58" fill="none" stroke="#B89A63" stroke-width="1.2"/>
+      <polygon points="-78,30 0,10 78,30" fill="none" stroke="#B89A63" stroke-width="1.2"/>
+      <polygon points="0,-110 -40,-58 0,10 40,-58" fill="#F8FBFD" fill-opacity=".7" stroke="#B89A63" stroke-width="1"/>
+      <!-- tech ring -->
+      <circle cx="0" cy="150" r="28" fill="none" stroke="#8A6A2F" stroke-width="2"/>
+      <path d="M-10 150 L-2 158 L12 140" fill="none" stroke="#8A6A2F" stroke-width="2.2"/>
+      <path d="M-70 150 L-36 150 M36 150 L70 150" stroke="#C8A86A" stroke-width="1.5"/>
+      <text x="0" y="200" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#7A6A55" letter-spacing="1">GROWN IN CONTROLLED PROCESS</text>
+    </g>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#5A4A35">
+      <text x="48" y="430">• Same crystal structure</text>
+      <text x="48" y="464">• Different pricing dynamics</text>
+      <text x="48" y="498">• Disclosure must be clear</text>
+    </g>
+  </g>
+
+  <!-- middle vs -->
+  <circle cx="800" cy="480" r="40" fill="#FBF8F2" stroke="#8A6A2F" stroke-width="2.5" filter="url(#shadow)"/>
+  <text x="800" y="488" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#8A6A2F">vs</text>
+</svg>

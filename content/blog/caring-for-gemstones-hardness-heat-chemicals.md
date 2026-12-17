@@ -174,6 +174,49 @@ A good seller or jeweler should answer clearly.
 
 This is enough for most people.
 
+## Travel and “small kit” checklist
+
+When you travel with jewelry, damage usually happens during packing and rushed routines.
+
+Carry a small care kit:
+- [ ] Soft lint-free cloth
+- [ ] Small zip pouches (one piece per pouch)
+- [ ] Padded jewelry case/roll
+- [ ] Small soft brush (optional)
+- [ ] A note/list of pieces you packed
+
+Travel habits:
+- Do not throw jewelry loose into a toiletry bag.
+- Keep pieces away from sunscreen/perfume bottles.
+- Remove rings before hotel gym, pool, or beach.
+- Put jewelry on after makeup in the morning.
+
+## Special cases people forget
+
+### Treated stones
+Some stones are treated (heat, oiling, fracture filling, coating etc.). Treatments can change what cleaning method is safe. Always ask the seller for treatment disclosure and care instructions.
+
+### Glued settings
+Some jewelry uses adhesive in components. Heat and chemicals can weaken glue. Avoid soaking unless a jeweler confirms it is safe.
+
+### Vintage pieces
+Older settings and stones may be fragile. Prefer a professional jeweler’s advice before any home cleaning.
+
+### Daily-wear engagement rings
+Rings take the most impact. Check prongs regularly; a loose prong is how stones get lost.
+
+## When to see a professional jeweler
+
+Go professional when you notice:
+- a stone moves or rattles
+- prongs look thin/bent
+- scratches on metal are heavy
+- clasp feels weak
+- pearls look dull/stained
+- you see cloudy buildup you cannot gently remove
+
+Ask the jeweler what method they will use (steam/ultrasonic/hand clean) and why it is safe for that stone.
+
 ## Final word
 
 Gemstone care is not about being overly careful. It is about knowing what can damage a piece and avoiding those few situations: hard knocks, heat shocks, and chemicals.

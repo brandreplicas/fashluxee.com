@@ -133,6 +133,47 @@ Be clear about your goal.
 
 Also remember: jewellery price includes making charges, design, brand, taxes, and retailer margin. Purity is only one part.
 
+## Buying vintage or unhallmarked gold
+
+Sometimes you’ll see older jewellery, inherited pieces, or items sold as “unhallmarked”. This needs extra caution.
+
+- **Vintage pieces** may predate current hallmark rules or have worn marks.
+- **Inherited items** may have unknown purity unless tested.
+- **Unhallmarked new items** are a bigger risk in markets where hallmarking is expected.
+
+What to do:
+1. Ask for a proper purity test at a trusted jeweller/assay/testing centre.
+2. Get the result in writing (purity/fineness and weight).
+3. If you are selling or exchanging, compare the test result with the invoice/quote.
+4. Do not rely on a verbal “it’s 22k” claim.
+
+In India, BIS also explains hallmarking as third-party assurance of purity; when hallmarking applies, prefer hallmarked jewellery and verify the HUID through official channels (BIS, checked December 17, 2026).
+
+## Invoice and record checklist (keep this)
+
+After purchase, keep:
+
+- [ ] Invoice with seller legal name and date
+- [ ] Purity/fineness stated on invoice (18K/750 etc.)
+- [ ] Gross/net weight and stone details (if any)
+- [ ] Hallmark photo (clear close-up)
+- [ ] Certificate/HUID details where applicable
+- [ ] Return/exchange/buyback terms in writing
+
+This helps for insurance, resale, repair, or disputes later.
+
+## Quick comparison: what you are actually paying for
+
+| Cost component | What it means | What to ask |
+|---|---|---|
+| Gold value | Based on purity and weight | What is the weight and fineness? |
+| Making charges | Labour/design/manufacturing | Fixed or percentage? |
+| Stones | Diamonds/gems add separate value | Are stones certified/separately listed? |
+| Taxes | Depends on local rules | Is tax included? |
+| Brand premium | Brand/design markup | Is resale/buyback affected? |
+
+A “good deal” is only good when the purity and weight are clear.
+
 ## A simple example
 
 A seller offers two chains:

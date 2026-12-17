@@ -156,10 +156,10 @@ A simple rule: if you cannot estimate the total cost, you are not ready to buy.
 Use this to get the facts quickly:
 
 ```text
-Hi, I’m interested in this watch. Before proceeding, could you please share:
+Hi, I'm interested in this watch. Before proceeding, could you please share:
 1) Clear photos/videos of the actual watch (dial, case sides, lugs, caseback, clasp, bracelet, movement if possible)
 2) Reference number and serial/ID details (can be partially masked)
-3) What’s included (box, papers, warranty card, extra links, receipts)
+3) What's included (box, papers, warranty card, extra links, receipts)
 4) Service history (who serviced it, when, what was replaced, invoice if available)
 5) Any polishing, repairs, or replacement parts
 6) Your written condition statement, return policy, and accepted payment method

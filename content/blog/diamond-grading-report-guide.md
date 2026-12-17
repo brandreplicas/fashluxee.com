@@ -162,7 +162,7 @@ The plot maps inclusions and characteristics.
 Use this message before you pay:
 
 ```text
-Hi, before I proceed I’d like to confirm these diamond/report details:
+Hi, before I proceed I'd like to confirm these diamond/report details:
 1) Lab name, report number, and report date
 2) Official report verification link or confirmation I can check on the lab website
 3) Whether the stone is laser-inscribed and if the inscription matches the report

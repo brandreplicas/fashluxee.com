@@ -146,14 +146,14 @@ Two stores may quote the same gold rate but very different making charges or unc
 ## Copy-paste questions for WhatsApp or in-store
 
 ```text
-Hi, I’m planning to buy this gold piece. Before confirming, please share:
+Hi, I'm planning to buy this gold piece. Before confirming, please share:
 1) Purity/karat and hallmark details
 2) HUID for the exact piece
 3) Gross weight, stone/other material weight, and net gold weight
 4) Gold rate used and making-charge calculation
 5) Full invoice breakup including GST
 6) Buyback/exchange policy in writing
-I’d also like to verify the HUID through official BIS channels before payment.
+I'd also like to verify the HUID through official BIS channels before payment.
 ```
 
 ## Buying scenarios and extra caution

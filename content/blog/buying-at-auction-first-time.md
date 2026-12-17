@@ -1,5 +1,5 @@
 ---
-title: "Buying at Auction for the First Time: A Luxury Buyer’s Checklist"
+title: "Buying at Auction for the First Time: A Luxury Buyer's Checklist"
 date: 2026-10-29T09:00:00+05:30
 lastmod: 2026-12-17T10:00:00+05:30
 draft: false
@@ -115,7 +115,7 @@ A good lot page gives you clues. It does not give you permission to skip due dil
 ### Questions to ask the specialist
 
 ```text
-Hi, I’m considering Lot [number]. Could you please confirm:
+Hi, I'm considering Lot [number]. Could you please confirm:
 1) The latest condition report and any known repairs/replacements?
 2) Whether the lot includes box/papers/certificates/accessories?
 3) Any additional fees, taxes, or import restrictions I should factor in?
@@ -208,7 +208,7 @@ If there is a problem, contact the auction house quickly and follow the process 
 ```text
 Lot #: ________
 Max TOTAL cost: ________
-Buyer’s premium/taxes estimate: ________
+Buyer's premium/taxes estimate: ________
 Max HAMMER bid: ________
 Condition report read: Yes / No
 Questions sent: Yes / No

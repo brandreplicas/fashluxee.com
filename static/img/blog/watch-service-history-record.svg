@@ -78,7 +78,7 @@
 
   <g transform="translate(900 700)">
     <path d="M0 0 L180 0 L150 54 L30 54 Z" fill="#EADFC8" stroke="#8A6A2F" stroke-width="2"/>
-    <text x="90" y="34" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#5A4A35">verify &middot; record &middot; keep</text>
+    <text x="90" y="34" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#5A4A35">verify &#183; record &#183; keep</text>
   </g>
   <text x="220" y="120" font-family="Georgia,serif" font-size="44" fill="#3D2E1A">A good service record protects value</text>
   <text x="220" y="152" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#7A6A55" letter-spacing="3">WATCH SERVICE HISTORY</text>

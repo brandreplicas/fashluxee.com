@@ -61,6 +61,7 @@ Your local rules may be different.
 
 ## The return-policy checklist (read this before paying)
 
+<div class="check-list">
 -  **Return window** - how many days?
 -  **Window starts when** - purchase date, delivery date, or acceptance?
 -  **Condition required** - unworn, tags attached, seals intact, no sizing/removal?
@@ -72,6 +73,7 @@ Your local rules may be different.
 -  **Restocking fee** - any deduction?
 -  **Exclusions** - final sale, custom, engraved, altered, opened beauty items, etc.
 -  **Inspection process** - who decides condition on return?
+</div>
 
 ## What to look for in luxury-specific policies
 

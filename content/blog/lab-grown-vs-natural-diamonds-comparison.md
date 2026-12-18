@@ -176,6 +176,7 @@ If the proof is missing, pause no matter which type you prefer.
 
 ## Side-by-side checklist
 
+<div class="check-list">
 -  Seller clearly disclosed natural vs lab-grown
 -  Reputable lab report provided
 -  Report number verified on official lab site
@@ -184,6 +185,7 @@ If the proof is missing, pause no matter which type you prefer.
 -  Total price is clear
 -  Return policy is written
 -  Purchase choice matches my goal (not pressure)
+</div>
 
 ## Final word
 

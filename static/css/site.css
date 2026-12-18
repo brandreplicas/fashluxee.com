@@ -93,10 +93,14 @@ button{font:inherit}
 .center-cta{margin-top:30px}
 .split{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
 .check-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
-.check-list li{position:relative;padding:12px 0 12px 34px;border-bottom:1px solid var(--line);color:var(--ink-soft);line-height:1.85}
-.check-list li:last-child{border-bottom:0}
-.check-list li::before{content:"";position:absolute;left:0;top:1.05em;width:14px;height:14px;border:1px solid var(--gold);background:transparent}
-.check-list li::after{content:"";position:absolute;left:4px;top:1.22em;width:7px;height:4px;border-left:1.5px solid var(--gold-dark);border-bottom:1.5px solid var(--gold-dark);transform:rotate(-45deg)}
+.check-list li,.prose .check-list li,.prose ul.check-list li{position:relative;padding:12px 0 12px 34px;border-bottom:1px solid var(--line);color:var(--ink-soft);line-height:1.85;list-style:none}
+.check-list li:last-child,.prose .check-list li:last-child{border-bottom:0}
+.check-list li::before,.prose .check-list li::before,.prose ul.check-list li::before{content:"";position:absolute;left:0;top:1.05em;width:14px;height:14px;border:1px solid var(--gold);background:transparent;transform:none}
+.check-list li::after,.prose .check-list li::after,.prose ul.check-list li::after{content:"";position:absolute;left:4px;top:1.22em;width:7px;height:4px;border-left:1.5px solid var(--gold-dark);border-bottom:1.5px solid var(--gold-dark);transform:rotate(-45deg)}
+.prose .check-list ul,.prose .check-list ol,.check-list ul,.check-list ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.prose .check-list ul li::marker,.prose .check-list ol li::marker{content:none}
+.prose .check-list ul li,.prose .check-list ol li{padding-left:34px}
+
 
 /* Screenshots */
 .shots-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}

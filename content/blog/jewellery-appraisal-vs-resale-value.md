@@ -186,6 +186,7 @@ Ask about the appraiser's credentials, method, and whether they are independent 
 
 ## Checklist: ask these before you trust any number
 
+<div class="check-list">
 -  What is the purpose of this value?
 -  What date is it based on?
 -  Is this replacement, resale, or fair market?
@@ -193,6 +194,7 @@ Ask about the appraiser's credentials, method, and whether they are independent 
 -  Are fees/taxes/commissions included or excluded?
 -  Is the appraiser/valuer independent?
 -  Is the document detailed enough to be useful?
+</div>
 
 ## Final word
 

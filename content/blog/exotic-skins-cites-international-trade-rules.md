@@ -172,6 +172,7 @@ If the seller cannot support a vintage claim, treat it as a risk.
 
 ## Quick checklist
 
+<div class="check-list">
 -  Species/material clearly identified
 -  Seller identity verified
 -  Country of origin and shipping route known
@@ -180,6 +181,7 @@ If the seller cannot support a vintage claim, treat it as a risk.
 -  Invoice is complete and accurate
 -  No false customs declaration requested
 -  Return/refund terms written
+</div>
 
 ## Final word
 

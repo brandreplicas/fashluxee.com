@@ -147,6 +147,7 @@ What to do:
 
 ## A simple authorized-retailer checklist
 
+<div class="check-list">
 -  I found the retailer on the brand's official website
 -  Store name and address match exactly
 -  Phone/website details match
@@ -154,6 +155,7 @@ What to do:
 -  Legal invoice name matches the business
 -  Payment beneficiary matches the business
 -  Warranty/return terms are in writing
+</div>
 
 ## Authorized retailer vs other sellers
 

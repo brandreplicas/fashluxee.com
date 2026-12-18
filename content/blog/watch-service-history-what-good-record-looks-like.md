@@ -247,6 +247,7 @@ Good records help the next buyer trust you. They also help you make better decis
 
 ## Final checklist
 
+<div class="check-list">
 -  Service provider is identifiable
 -  Date is clear
 -  Record matches the exact watch
@@ -254,6 +255,7 @@ Good records help the next buyer trust you. They also help you make better decis
 -  Replaced parts are disclosed
 -  Pressure test/warranty noted where relevant
 -  Seller allows independent inspection
+</div>
 
 ## How Fashluxee can help
 

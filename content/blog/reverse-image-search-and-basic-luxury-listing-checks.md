@@ -130,6 +130,7 @@ Tip: test more than one image from the listing. Scammers sometimes mix one stole
 
 ## Red flags checklist
 
+<div class="check-list">
 -  Same photos appear on other listings/sites
 -  Seller avoids video or fresh photos
 -  Price is far below market with urgency
@@ -140,6 +141,7 @@ Tip: test more than one image from the listing. Scammers sometimes mix one stole
 -  Payment method has no buyer protection
 -  "Friend/courier will deliver" story feels odd
 -  You feel rushed
+</div>
 
 If you tick 2-3 of these, pause. If you tick more, walk away.
 

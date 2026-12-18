@@ -192,6 +192,7 @@ If the watch is right, the papers are a plus. If the watch is wrong, the papers 
 
 ## Checklist before you pay
 
+<div class="check-list">
 -  I know exactly what "full set" includes
 -  Serial/reference on papers matches the watch
 -  Retailer/seller details are verifiable
@@ -199,6 +200,7 @@ If the watch is right, the papers are a plus. If the watch is wrong, the papers 
 -  Service/parts/polishing history was asked about
 -  Independent inspection is allowed
 -  Price reflects missing documents (if any)
+</div>
 
 ## How Fashluxee can help
 

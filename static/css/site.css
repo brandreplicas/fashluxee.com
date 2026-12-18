@@ -114,6 +114,9 @@ button{font:inherit}
 .prose h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:1.35rem;margin:26px 0 8px;color:var(--ink)}
 .prose p,.prose li{color:var(--ink-soft);line-height:1.95}
 .prose a{color:var(--gold-dark);text-underline-offset:3px}
+.prose a.btn-gold,.prose a.btn-gold:visited,.prose a.btn-gold:hover,.prose a.btn-gold:focus-visible{color:#fff;text-decoration:none}
+.prose a.btn-ghost,.prose a.btn-ghost:visited{color:var(--ink);text-decoration:none}
+.prose a.btn-ghost:hover,.prose a.btn-ghost:focus-visible{color:var(--gold-dark)}
 .prose ul,.prose ol{margin:18px 0 24px;padding:0;list-style:none;display:grid;gap:10px}
 .prose ul li,.prose ol li{position:relative;padding-left:28px;color:var(--ink-soft);line-height:1.9}
 .prose ul li::before{content:"";position:absolute;left:2px;top:.78em;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg);background:transparent}

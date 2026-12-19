@@ -62,17 +62,19 @@ Your local rules may be different.
 ## The return-policy checklist (read this before paying)
 
 <div class="check-list">
--  **Return window** - how many days?
--  **Window starts when** - purchase date, delivery date, or acceptance?
--  **Condition required** - unworn, tags attached, seals intact, no sizing/removal?
--  **Packaging required** - box, papers, accessories, certificates?
--  **Refund method** - original payment, store credit, exchange only?
--  **Refund timing** - how many business days after receipt/inspection?
--  **Return shipping** - who pays?
--  **Insurance in transit** - who is responsible if lost/damaged during return?
--  **Restocking fee** - any deduction?
--  **Exclusions** - final sale, custom, engraved, altered, opened beauty items, etc.
--  **Inspection process** - who decides condition on return?
+<ul>
+<li><strong>Return window</strong> - how many days?</li>
+<li><strong>Window starts when</strong> - purchase date, delivery date, or acceptance?</li>
+<li><strong>Condition required</strong> - unworn, tags attached, seals intact, no sizing/removal?</li>
+<li><strong>Packaging required</strong> - box, papers, accessories, certificates?</li>
+<li><strong>Refund method</strong> - original payment, store credit, exchange only?</li>
+<li><strong>Refund timing</strong> - how many business days after receipt/inspection?</li>
+<li><strong>Return shipping</strong> - who pays?</li>
+<li><strong>Insurance in transit</strong> - who is responsible if lost/damaged during return?</li>
+<li><strong>Restocking fee</strong> - any deduction?</li>
+<li><strong>Exclusions</strong> - final sale, custom, engraved, altered, opened beauty items, etc.</li>
+<li><strong>Inspection process</strong> - who decides condition on return?</li>
+</ul>
 </div>
 
 ## What to look for in luxury-specific policies

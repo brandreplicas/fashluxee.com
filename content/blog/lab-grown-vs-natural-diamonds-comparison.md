@@ -177,14 +177,16 @@ If the proof is missing, pause no matter which type you prefer.
 ## Side-by-side checklist
 
 <div class="check-list">
--  Seller clearly disclosed natural vs lab-grown
--  Reputable lab report provided
--  Report number verified on official lab site
--  4Cs and measurements match the report
--  Inscription matches (if applicable)
--  Total price is clear
--  Return policy is written
--  Purchase choice matches my goal (not pressure)
+<ul>
+<li>Seller clearly disclosed natural vs lab-grown</li>
+<li>Reputable lab report provided</li>
+<li>Report number verified on official lab site</li>
+<li>4Cs and measurements match the report</li>
+<li>Inscription matches (if applicable)</li>
+<li>Total price is clear</li>
+<li>Return policy is written</li>
+<li>Purchase choice matches my goal (not pressure)</li>
+</ul>
 </div>
 
 ## Final word

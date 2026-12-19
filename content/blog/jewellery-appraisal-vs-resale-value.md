@@ -187,13 +187,15 @@ Ask about the appraiser's credentials, method, and whether they are independent 
 ## Checklist: ask these before you trust any number
 
 <div class="check-list">
--  What is the purpose of this value?
--  What date is it based on?
--  Is this replacement, resale, or fair market?
--  What method/comparables were used?
--  Are fees/taxes/commissions included or excluded?
--  Is the appraiser/valuer independent?
--  Is the document detailed enough to be useful?
+<ul>
+<li>What is the purpose of this value?</li>
+<li>What date is it based on?</li>
+<li>Is this replacement, resale, or fair market?</li>
+<li>What method/comparables were used?</li>
+<li>Are fees/taxes/commissions included or excluded?</li>
+<li>Is the appraiser/valuer independent?</li>
+<li>Is the document detailed enough to be useful?</li>
+</ul>
 </div>
 
 ## Final word

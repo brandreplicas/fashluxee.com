@@ -148,13 +148,15 @@ What to do:
 ## A simple authorized-retailer checklist
 
 <div class="check-list">
--  I found the retailer on the brand's official website
--  Store name and address match exactly
--  Phone/website details match
--  The location is authorized for sales (not service-only)
--  Legal invoice name matches the business
--  Payment beneficiary matches the business
--  Warranty/return terms are in writing
+<ul>
+<li>I found the retailer on the brand's official website</li>
+<li>Store name and address match exactly</li>
+<li>Phone/website details match</li>
+<li>The location is authorized for sales (not service-only)</li>
+<li>Legal invoice name matches the business</li>
+<li>Payment beneficiary matches the business</li>
+<li>Warranty/return terms are in writing</li>
+</ul>
 </div>
 
 ## Authorized retailer vs other sellers

@@ -131,12 +131,14 @@ Especially for pearls and softer stones, this matters a lot.
 ## Storage checklist (simple but effective)
 
 <div class="check-list">
--  Store pieces separately (soft pouches or lined compartments)
--  Keep diamonds away from softer gems
--  Use padded boxes for travel
--  Keep pieces dry and away from direct heat/sun
--  Fasten chains/clasps to prevent tangles
--  Do not store heavy items on top of delicate pieces
+<ul>
+<li>Store pieces separately (soft pouches or lined compartments)</li>
+<li>Keep diamonds away from softer gems</li>
+<li>Use padded boxes for travel</li>
+<li>Keep pieces dry and away from direct heat/sun</li>
+<li>Fasten chains/clasps to prevent tangles</li>
+<li>Do not store heavy items on top of delicate pieces</li>
+</ul>
 </div>
 
 ## Travel and daily-wear habits

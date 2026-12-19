@@ -248,13 +248,15 @@ Good records help the next buyer trust you. They also help you make better decis
 ## Final checklist
 
 <div class="check-list">
--  Service provider is identifiable
--  Date is clear
--  Record matches the exact watch
--  Work performed is specific
--  Replaced parts are disclosed
--  Pressure test/warranty noted where relevant
--  Seller allows independent inspection
+<ul>
+<li>Service provider is identifiable</li>
+<li>Date is clear</li>
+<li>Record matches the exact watch</li>
+<li>Work performed is specific</li>
+<li>Replaced parts are disclosed</li>
+<li>Pressure test/warranty noted where relevant</li>
+<li>Seller allows independent inspection</li>
+</ul>
 </div>
 
 ## How Fashluxee can help
